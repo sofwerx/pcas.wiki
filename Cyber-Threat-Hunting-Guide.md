@@ -73,21 +73,21 @@ This aspect of the loop is critical. The investment in fancy threat hunting tool
 10.	Hone in security skills
 
 **VI.	REFERENCES **
-A.	APACHE SPOT
-	Apache Spot Documentation (http://spot.incubator.apache.org/doc/)
-	Apache Spot Demo (https://www.youtube.com/watch?v=8c_Z1G-MyZM)
-	Apache Spot Technical Overview (https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
-B.	HUNTING INSIDERS, HACKTIVISTS, APTS, AND THE UNDEFINED
-	Hacktivists
-o	Profiling the Hacker (https://www.sans.org/reading-room/whitepapers/hackers/profiling-hackers-33864)
-o	Tracking Down the Hacker (http://theconversation.com/hunting-hackers-an-ethical-hacker-explains-how-to-track-down-the-bad-guys-70927)
-	Insiders (https://www.sans.org/reading-room/whitepapers/analyst/action-insider-threat-37322)
-	APTs (https://www.sans.org/reading-room/whitepapers/detection/home-field-advantage-indicators-compromise-hunt-down-advanced-persistent-threat-35462)
-	Undefined  (https://www.rsaconference.com/writable/presentations/file_upload/anf-w04_hunting-the-undefined-threat-advanced-analytics-_-visualization.pdf)
+    * APACHE SPOT
+       [1] [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
+       [2] [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
+       [3] [Apache Spot Technical Overview](https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
+   * HUNTING INSIDERS, HACKTIVISTS, APTS, AND THE UNDEFINED 
+       * Hacktivists
+           * [Profiling the Hacker](https://www.sans.org/reading-room/whitepapers/hackers/profiling-hackers-33864)
+           * [Tracking Down the Hacker](http://theconversation.com/hunting-hackers-an-ethical-hacker-explains-how-to-track-down-the-bad-guys-70927)
+        * [Insiders](https://www.sans.org/reading-room/whitepapers/analyst/action-insider-threat-37322)
+	* [APTs](https://www.sans.org/reading-room/whitepapers/detection/home-field-advantage-indicators-compromise-hunt-down-advanced-persistent-threat-35462)
+	* [Undefined](https://www.rsaconference.com/writable/presentations/file_upload/anf-w04_hunting-the-undefined-threat-advanced-analytics-_-visualization.pdf)
 
-C.	HUNTING TECHNIQUES
-	Effective Threat Hunting (https://www.sans.org/reading-room/whitepapers/analyst/who-what-where-when-effective-threat-hunting-36785)
-	Intelligence Driven Threat Detection Response (https://www.rsa.com/content/dam/rsa/PDF/h1304-intelligence-driven-threat-detection-response-wp.pdf)
-	Automating the Hunt (https://www.sans.org/reading-room/whitepapers/analyst/automating-hunt-hidden-threats-36282)
+    * HUNTING TECHNIQUES
+       * [Effective Threat Hunting](https://www.sans.org/reading-room/whitepapers/analyst/who-what-where-when-effective-threat-hunting-36785)
+       * [Intelligence Driven Threat Detection Response](https://www.rsa.com/content/dam/rsa/PDF/h1304-intelligence-driven-threat-detection-response-wp.pdf)
+       * [Automating the Hunt](https://www.sans.org/reading-room/whitepapers/analyst/automating-hunt-hidden-threats-36282)
 
 
