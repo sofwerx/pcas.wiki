@@ -35,8 +35,6 @@ It is crucial to know all the ins and outs of your network. Knowing what’s nor
 **IV.	STREAMLINE THE HUNT USING THE CYBER THREAT HUNTING LOOP**
 The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical, and creates a security environment with continuous improvement.
 
-
-
 A.	HYPOTHESIZE
 Start the hunt by generating a hypothesis about where certain activity may be located within your environment. For advanced levels, it may be useful to automate hypotheses by generating risk algorithms based on Kill Chain behavioral analytics.
 B.	INVESTIGATE
