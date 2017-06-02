@@ -35,22 +35,22 @@ It is crucial to know all the ins and outs of your network. Knowing what’s nor
 **IV.	STREAMLINE THE HUNT USING THE CYBER THREAT HUNTING LOOP**
 The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical, and creates a security environment with continuous improvement.
 
-* HYPOTHESIZE
+* **HYPOTHESIZE**
 Start the hunt by generating a hypothesis about where certain activity may be located within your environment. For advanced levels, it may be useful to automate hypotheses by generating risk algorithms based on Kill Chain behavioral analytics.
 
-* INVESTIGATE
+* **INVESTIGATE** -
 Once a hypotheses are formed, they need to be investigated using various tools and technique, specifically Linked Data Analysis and visualizations. Tools that are effective will leverage raw and linked data analysis techniques to discover where threats lie in the network.
 
-* DISCOVER
+* **DISCOVER** -
 Activities that remain unexplained are investigated further in order to discover the APTs origin and used techniques. Consultation with experts on the various systems involved may be needed.
 
-* RESPOND
+* **RESPOND** -
 After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are:
 	Remove the malware and restore all altered/removed files to original state 
 	Update configurations, permissions, and software versions for prevention
 	Apply security patches to prevent similar attacks
 
-* IMPROVE
+* **IMPROVE** -
 Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. The range of activities may include: 
     1. New or updated firewall rules, IPS rules, and alerts in your SIEM system
     2. Improved incident response procedures
@@ -77,7 +77,7 @@ This aspect of the loop is critical. The investment in fancy threat hunting tool
        [1] [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        [2] [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
        [3] [Apache Spot Technical Overview](https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
-   * HUNTING INSIDERS, HACKTIVISTS, APTS, AND THE UNDEFINED 
+   * HUNTING INSIDERS, HACKTIVISTS, APTs, AND THE UNDEFINED 
        * Hacktivists
            * [Profiling the Hacker](https://www.sans.org/reading-room/whitepapers/hackers/profiling-hackers-33864)
            * [Tracking Down the Hacker](http://theconversation.com/hunting-hackers-an-ethical-hacker-explains-how-to-track-down-the-bad-guys-70927)
