@@ -2,17 +2,17 @@
 
 # Cyber Threat Hunting – PCAS Guide
 
-**I.	WHAT IS CYBER THREAT HUNTING?**
+**I. WHAT IS CYBER THREAT HUNTING?**
 Cyber Threat Hunting in its simplest terms, is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
-**II.	WHEN SHOULD YOU HUNT?**
+**II. WHEN SHOULD YOU HUNT?**
 Hunting is a manual network defense technique that should be used on a threat, only when current network security tools fail to stop the threat. Hunting should be specifically used for the following:
        * Advanced Persistent Threats (APTs)
        *  Organized Crime
        *  Hacktivists
 “An attacker only has to be successful once, but defender has to stop 100% of attacks”
 
-**III.	DETERMINE THE GOOD AND THE BAD IN YOUR NETWORK**
+**III. DETERMINE THE GOOD AND THE BAD IN YOUR NETWORK**
 Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic looks like when it that passes through. Do you really know your network? Some key questions to test the knowledge of your network are below:
 1.	How many devices do you have on your agency and enterprise networks?
 	Can you name them with IP address, basic function and applications running?
@@ -32,10 +32,10 @@ Managing a massive network is not easy, but in order to master the hunt, you mus
 	Can you account for 100 percent of the network traffic? If not, how do you resolve the traffic not accounted for? 
 It is crucial to know all the ins and outs of your network. Knowing what’s normal will allow you to easily spot the abnormalities.
 
-**IV.	STREAMLINE THE HUNT USING THE CYBER THREAT HUNTING LOOP**
+**IV. STREAMLINE THE HUNT USING THE CYBER THREAT HUNTING LOOP**
 The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical, and creates a security environment with continuous improvement.
 
-* **HYPOTHESIZE**
+* **HYPOTHESIZE** -
 Start the hunt by generating a hypothesis about where certain activity may be located within your environment. For advanced levels, it may be useful to automate hypotheses by generating risk algorithms based on Kill Chain behavioral analytics.
 
 * **INVESTIGATE** -
@@ -60,7 +60,7 @@ Once the attack has been remediated, it is imperative that network defenses are 
 
 This aspect of the loop is critical. The investment in fancy threat hunting tools and spectacular personnel is mostly wasted if there is no feedback loop in place to highlight lessons learned and defense updates.
 
-**V.	TEN EFFECTIVE TIPS FOR THREAT HUNTING**
+**V. TEN EFFECTIVE TIPS FOR THREAT HUNTING**
 1.	Know your environment 
 2.	Think like an attacker
 3.	OODA Mindset
@@ -72,7 +72,7 @@ This aspect of the loop is critical. The investment in fancy threat hunting tool
 9.	Keep track of all hunts
 10.	Hone in security skills
 
-**VI.	REFERENCES **
+**VI. REFERENCES **
    * APACHE SPOT
        [1] [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        [2] [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
