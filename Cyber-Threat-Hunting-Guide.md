@@ -10,7 +10,6 @@ Hunting is a manual network defense technique that should be used on a threat, o
        * Advanced Persistent Threats (APTs)
        *  Organized Crime
        *  Hacktivists
-“An attacker only has to be successful once, but defender has to stop 100% of attacks”
 
 **III. DETERMINE THE GOOD AND THE BAD IN YOUR NETWORK**
 Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic looks like when it that passes through. Do you really know your network? Some key questions to test the knowledge of your network are below:
