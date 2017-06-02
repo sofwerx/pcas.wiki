@@ -41,10 +41,7 @@ Once a hypotheses are formed, they need to be investigated using various tools a
 Activities that remain unexplained are investigated further in order to discover the APTs origin and used techniques. Consultation with experts on the various systems involved may be needed.
 
 * **RESPOND** -
-After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are:
-       * Remove the malware and restore all altered/removed files to original state
-       * Update configurations, permissions, and software versions for prevention
-       * Apply security patches to prevent similar attacks
+After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are: Remove the malware and restore all altered/removed files to original state, update configurations, permissions, and software versions for prevention, and apply security patches to prevent similar attacks.
 
 * **IMPROVE** -
 Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. The range of activities may include:
