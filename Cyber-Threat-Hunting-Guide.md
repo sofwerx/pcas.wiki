@@ -49,14 +49,14 @@ Once the attack has been remediated, it is imperative that network defenses are 
 **V. TEN EFFECTIVE TIPS FOR THREAT HUNTING**
  1.	Know your environment 
  2.	Think like an attacker
-      3.	OODA Mindset
-      4.	Devote sufficient resources to the Hunt
-      5.	Deploy Endpoint Intel across the Enterprise
-      6.	Supplement Endpoint Intel with Network Intel
-      7.	Collaborate across the IT environment
-      8.	Identify the latest attack trends
-      9.	Keep track of all hunts
-     10.	Hone in security skills
+ 3.	OODA Mindset
+ 4.	Devote sufficient resources to the Hunt
+ 5.	Deploy Endpoint Intel across the Enterprise
+ 6.	Supplement Endpoint Intel with Network Intel
+ 7.	Collaborate across the IT environment
+ 8.	Identify the latest attack trends
+ 9.	Keep track of all hunts
+ 10.	Hone in security skills
 
 **VI. REFERENCES**
    * APACHE SPOT
