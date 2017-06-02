@@ -73,7 +73,7 @@ This aspect of the loop is critical. The investment in fancy threat hunting tool
 10.	Hone in security skills
 
 **VI.	REFERENCES **
-    * APACHE SPOT
+   * APACHE SPOT
        [1] [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        [2] [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
        [3] [Apache Spot Technical Overview](https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
