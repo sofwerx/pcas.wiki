@@ -6,10 +6,7 @@
 Cyber Threat Hunting in its simplest terms, is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
 **II. WHEN SHOULD YOU HUNT?**
-Hunting is a manual network defense technique that should be used on a threat, only when current network security tools fail to stop the threat. Hunting should be specifically used for the following:
-       * Advanced Persistent Threats (APTs)
-       *  Organized Crime
-       *  Hacktivists
+Hunting is a manual network defense technique that should be used on a threat, only when current network security tools fail to stop the threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs),Organized Crime, and Hacktivists.
 
 **III. DETERMINE THE GOOD AND THE BAD IN YOUR NETWORK**
 Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic looks like when it that passes through. Do you really know your network? Some key questions to test the knowledge of your network are below:
@@ -71,7 +68,7 @@ This aspect of the loop is critical. The investment in fancy threat hunting tool
 9.	Keep track of all hunts
 10.	Hone in security skills
 
-**VI. REFERENCES **
+**VI. REFERENCES**
    * APACHE SPOT
        [1] [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        [2] [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
