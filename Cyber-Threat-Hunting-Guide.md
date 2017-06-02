@@ -42,17 +42,17 @@ Activities that remain unexplained are investigated further in order to discover
 
 * **RESPOND** -
 After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are:
-	Remove the malware and restore all altered/removed files to original state 
-	Update configurations, permissions, and software versions for prevention
-	Apply security patches to prevent similar attacks
+       * Remove the malware and restore all altered/removed files to original state
+       * Update configurations, permissions, and software versions for prevention
+       * Apply security patches to prevent similar attacks
 
 * **IMPROVE** -
-Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. The range of activities may include: 
-       1. New or updated firewall rules, IPS rules, and alerts in your SIEM system
-       2. Improved incident response procedures
-       3. Updates to infrastructure, application, or security architecture
-       4. Changes in application development, testing, QA or QC tools and processes
-       5. New alerting rules in Cb Response or similar endpoint detection and response tools
+Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. The range of activities may include:
+       * New or updated firewall rules, IPS rules, and alerts in your SIEM system
+       * Improved incident response procedures
+       * Updates to infrastructure, application, or security architecture
+       * Changes in application development, testing, QA or QC tools and processes
+       * New alerting rules in Cb Response or similar endpoint detection and response tools
 
 This aspect of the loop is critical. The investment in amazing threat hunting tools and spectacular personnel is pretty much wasted if there is no feedback loop in place to highlight lessons learned and implementing defense updates.
 
