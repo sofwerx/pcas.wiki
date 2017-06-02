@@ -46,19 +46,17 @@ After total extent of an attack is known, in order to remediate the attack a res
 * **IMPROVE** -
 Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. Some examples may include, new or updated firewall rules, IPS rules, and alerts in your SIEM system, improved incident response procedures, updates to infrastructure, application, or security architecture, etc.
 
-This aspect of the loop is critical. The investment in amazing threat hunting tools and spectacular personnel is pretty much wasted if there is no feedback loop in place to highlight lessons learned and implementing defense updates.
-
 **V. TEN EFFECTIVE TIPS FOR THREAT HUNTING**
-1.	Know your environment 
-2.	Think like an attacker
-3.	OODA Mindset
-4.	Devote sufficient resources to the Hunt
-5.	Deploy Endpoint Intel across the Enterprise
-6.	Supplement Endpoint Intel with Network Intel
-7.	Collaborate across the IT environment
-8.	Identify the latest attack trends
-9.	Keep track of all hunts
-10.	Hone in security skills
+      1.	Know your environment 
+      2.	Think like an attacker
+      3.	OODA Mindset
+      4.	Devote sufficient resources to the Hunt
+      5.	Deploy Endpoint Intel across the Enterprise
+      6.	Supplement Endpoint Intel with Network Intel
+      7.	Collaborate across the IT environment
+      8.	Identify the latest attack trends
+      9.	Keep track of all hunts
+     10.	Hone in security skills
 
 **VI. REFERENCES**
    * APACHE SPOT
