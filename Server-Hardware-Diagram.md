@@ -1,5 +1,5 @@
 # Cluster Setup
-![http://imgur.com/a/xDlWy](http://imgur.com/a/xDlWy)
+![Cluster Diagram](http://imgur.com/D2D95dN)
 
    The cluster is comprised of five nodes and a sixth one working as a DHCP server with Internet access. Server 6 will pass Internet connection to the other nodes using rules specified in the iptables. Server 2 is connected to a tap so that it may be able to take in network traffic to analyze. Servers 1 - 4 are connected to the JBOD, a large group of hard drives, so that they may store large amounts of data with HDFS. 
 
