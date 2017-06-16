@@ -1,9 +1,14 @@
 # Server Specs
-  Processor: Intel Xeon E5-2650V4 2.2GHz 
-  RAM: 4 x 8GB 2400Mhz DDR4
-  Storage: 4 x 2TB 2.5" Seagate Hard Drives
-  JBOD Storage:62 TB
-  Model #:1028TP-DC0R
+  Processor: Intel Xeon E5-2650V4 2.2GHz  
+ 
+  RAM: 4 x 8GB 2400Mhz DDR4  
+
+  Storage: 4 x 2TB 2.5" Seagate Hard Drives  
+
+  JBOD Storage:62 TB  
+
+  Model #:1028TP-DC0R  
+
   Make: SuperMicro
 
 # Switch Spces
