@@ -11,4 +11,4 @@ List of errors encountered:
 4. Use dhcp on your private lan with private ip addresses. Cloudera gets confused easily and the routing must be setup properly.
 5. 1 GBs connection per host is recommended.
 6. Hadoop will remember past configurations. When reinstalling you may need to delete nn & dn in dfs folder.
-7. 
+7.  Run master_collector as sudoand worker as hdfs user.
