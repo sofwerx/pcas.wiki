@@ -25,4 +25,15 @@
    * Ubuntu: apt-get install docker-ce
 
 
+# General Syntax
+
+* docker ps # List all containers created. Includes useful information.
+
+* docker start # Used to start a stopped docker container.
+
+* docker stats # Shows CPU usage, RAM usage, and other data about all containers.
+
+* docker build "path to dockerfile" # Builds docker image from docker file.
+
+* docker pull "docker image name" # Downloads docker image from Dockerhub.
 
