@@ -37,3 +37,6 @@
 
 * docker pull \<docker image name\> # Downloads docker image from Dockerhub.
 
+* docker rmi \<docker image name:tag\> # Deletes docker images.  
+
+* docker rm \<docker container\>
