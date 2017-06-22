@@ -33,7 +33,7 @@
 
 * docker stats # Shows CPU usage, RAM usage, and other data about all containers.
 
-* docker build <path to dockerfile> # Builds docker image from docker file.
+* docker build \<path to dockerfile\> # Builds docker image from docker file.
 
-* docker pull <docker image name> # Downloads docker image from Dockerhub.
+* docker pull \<docker image name\> # Downloads docker image from Dockerhub.
 
