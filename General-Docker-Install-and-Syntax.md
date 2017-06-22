@@ -35,8 +35,14 @@
 
 * docker build \<path to dockerfile\> # Builds docker image from docker file.
 
-* docker pull \<docker image name\> # Downloads docker image from Dockerhub.
+* docker pull \<docker image name:tag\> # Downloads docker image from Dockerhub.
 
 * docker rmi \<docker image name:tag\> # Deletes docker images.  
 
-* docker rm \<docker container\>
+* docker rm \<docker container\> # Deletes docker container.
+
+* docker run \<docker image name:tag\> # Creates docker container from image used.
+  *  -i # Interactive mode, keeps STDIN open even if not attached.
+  *  -t # Allocate a pseudo-TTY.
+
+* docker volume # Creates sharable storage among docker containers
