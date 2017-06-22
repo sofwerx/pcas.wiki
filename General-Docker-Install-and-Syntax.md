@@ -3,8 +3,8 @@
 1. Install dependencies for docker and make sure your OS is up to date.
    * Centos: yum install -y yum-utils device-mapper-persistent-data lvm2  
 
-   * Ubuntu: apt-get install \
-    apt-transport-https \
+   * Ubuntu: apt-get install \\ \
+    apt-transport-https \\ \
     ca-certificates \
     curl \
     software-properties-common
