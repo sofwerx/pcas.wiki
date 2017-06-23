@@ -90,4 +90,8 @@ Having a proactive stance on is critical in today's internet environment to prev
 
 * Updates: Did you keeping your operating system and software up to date can help prevent common malware form infecting your network and costing thousands? For example, the WannaCry ransomware can be defeated with a simple Windows update. Most modern operating systems can be set to do automatic updates so outside work hours so, they don't interfere with employees trying to work.
 
-* Modern Operating Systems: Having the current iteration        
+* Modern Operating Systems: 
+
+* Anti-virus Solutions:
+
+* Encryption: 
