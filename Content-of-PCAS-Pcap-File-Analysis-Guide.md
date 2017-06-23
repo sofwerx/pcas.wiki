@@ -79,6 +79,15 @@ Malware in Pcap Files
 
 When looking through a pcap file for malware is a difficult task. However, there are a couple things we can look for when analyzing a pcap file.
 
-* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request(Will Cite).   
+* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request(Will Cite).
+
+* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions.   
 
 Countermeasures
+
+Most organizations will experience a security incident of some kind however, it is just a question of when. 
+Having a proactive stance on is critical in today's internet environment to prevent security incidents.
+
+* Updates: Did you keeping your operating system and software up to date can help prevent common malware form infecting your network and costing thousands? For example, the WannaCry ransomware can be defeated with a simple Windows updates. Most modern operating systems can be set to do automatic updates so outside work hours so, they don't interfere with employees trying to work.
+
+* Modern Operating Systems: Having a modern operating system allows you to get regular security patches     
