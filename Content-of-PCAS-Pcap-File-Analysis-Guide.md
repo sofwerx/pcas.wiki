@@ -71,12 +71,23 @@ Network Attacks
 Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request.  
 
 Distributed-Denial-of-Service attack (DDoS): Same principle as DoS attack expect there are multiple computers attacking one victim computer. The amount of computers can range from a handful to thousands. Although DoS and DDoS attacks are easy to spot and mitigate however, the power that a successful attack has is tremendous. A recent notable example was the DDoS attack against Dyn a DNS provider. 
+
 Network Sniffing: As the name implies we are sniffing the network to see what is going on in the network. We can sniff both wireless and wired networks however, with wired networks there are a couple exceptions. Wireless networks are the easiest ones to sniff.  One can just sit on their laptop and start up many readily available tools like, Wireshark. It is free and full of guides on the internet on how to use it. Wired network sniffing however, is more difficult. On modern networks, we have devices called switches. These devices route packets to only the destined host. Even if I plugged into a port on the switch and got my packet sniffer running it wouldn’t make a difference. I am still seeing only the traffic destined for my computer. The only way around this if there is a network tap on the network or port mirroring is enabled on the switch. Port mirroring means that one port on the switch has all the traffic sent to it however, to access that port you need physical access to the switch.
+
 Session Hijacking: A attacker attempts to take over a session between two computers by impersonating one of them. This can be done by sniffing the cookies between both computers. The attacker then tries to impersonate the computer of his/her choice.
+
 Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. 
 
 
 
-Malware on Networks
+Introduction to Malware
+
+Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
+
+Malware in Pcap Files
+
+When looking through a pcap file for malware is a difficult task. However, there are a couple things we can look for when analyzing a pcap file.
+
+* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. 
 
 Countermeasures
