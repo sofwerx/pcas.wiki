@@ -1,0 +1,82 @@
+PCAS Project Pcap File Analysis Guide
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introduction
+	Pcap file analysis plays a key role in monitoring a network for potential threats or for looking for ways to make your network more secure. In pcap file analysis we capture some network traffic off the network and look at it with some software. In this project, we are using Apache Spot however, for single capture sessions Wireshark is a popular alternative.
+
+Common Protocols
+	Before we look at examples of malicious traffic let’s look at a couple of networking protocols that you need to be familiar with. In modern computer networking, we have two kinds of protocols Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for a reliable message delivery for protocols that need to transmit time sensitive traffic to another host. UDP on the other hand just sends packets. This means that packets can be sent quicker but, you run the risk of some packets being lost. In that case the sending computer would retransmit.
+	
+•	File Transfer Protocol (FTP): FTP runs on port 20 and 21. Like the name implies we use this protocol to transfer files from client to server or vice versa. However, we don’t use it anymore because it is not secure protocol. Everything in FTP is sent clear text and can be sniffed off the network. It is recommended to use SFTP instead.
+
+•	Telnet: Telnet runs on port 23 and it allows for remote administration of networking devices like routers and switches. However, like FTP we do not use it anymore because it sends everything clear text. In this case, you could grab the credentials that a network uses to login into the switch and an attacker could login in. It is recommended to use its secure alternative SSH.
+
+•	Secure Socket Host (SSH): SSH runs on port 22 and it an encryption protocol that allows for secure remote administration of networking devices. This protocol was a step forward because it provides confidentiality by encryption and integrity by using hashing techniques.
+
+•	Secure Copy Protocol (SCP):  SCP runs on port 22 and it allows for file transfer between hosts across a network. It uses the same mechanisms that SSH uses so, when the data is transferred confidentiality and integrity are ensured.
+
+•	Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart FTP. However, its uses SSH mechanisms to encrypt its connection and provide better integrity to the data.
+
+•	Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and it is the protocol responsible for transferring mail between servers. Other mail protocols like POP3 is used to download email from those servers. SMTP by default does not provide any encryption and thus your emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL or TLS.
+
+•	Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into ip addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the url and queries a server asking it for the ip address.
+
+•	Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet, and other information. DHCP can be turned off and then you would have to manually input a networking configuration.
+
+•	Hyper Text Transfer Protocol (HTTP): HTTP runs on port 80 and is used to transfer webpages over the internet. By default, http is not encrypted and all webpages you visit can see seen if someone is looking. This is a pain when trying to send sensitive information across the internet. However, this is solved by using an encryption protocol with HTTP. We call this Hyper Text Transfer Protocol Secure or HTTPS for short. HTTPS operates on port 443 and uses TLS or SSL commonly for encryption.
+
+•	 Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices like, routers and switches. SNMP agents on the network devices send errors and other information back to a server running SNMP management software. The first two versions of SNMP v1 and v2 had security flaws. Both versions should not be used on any network. SNMPv3 however, is much better using encryption to keep the data send back to the SNMP server confidential. It also uses authentication to verify the sender of the data.
+
+
+
+
+Quick Reference Port Table
+Protocol	Port	Comment
+FTP	20, 21	Was commonly used for transferring files but, is now insecure. Use SFTP instead.
+Telnet	23	Was commonly used for remote administration but, is now insecure. Use SSH instead.
+SSH, SCP, SFTP	22	Secure versions of FTP and Telnet.
+SMTP	25	Transfers email across servers unencrypted. Can be made more secure.
+DNS	53	Translates hostnames in ip addresses.
+DHCP	67	Assigns requesting hosts on the network configuration.
+HTTP	80	Transfers web pages over the internet insecurely.
+HTTPS	443	Encrypts the transfer of web pages.
+SNMP	161, 162	Manages network devices like switches and routers.
+    
+
+Network Attacks
+ ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
+•	Denial-of-Service attack: ARP spoofing can be used to link ip addresses to an attackers MAC address to deny any traffic intend for those computers to reach their destination. In a Distributed Denial of Service Attack the attacker could link multiple ip addresses to one webserver and overwhelm it with traffic from the other host.
+
+•	Man-in-the-Middle: As touched on in DoS attacks how an attacker can route traffic to himself with ARP spoofing. The attacker could take that traffic modify it and send it to its destination.
+
+•	Mapping a Network: An attacker can send falsified ARP messages over the network to determine if there is a host at an ip address. Usually the attacker will go down the list of all available. 
+Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request.  
+
+Distributed-Denial-of-Service attack (DDoS): Same principle as DoS attack expect there are multiple computers attacking one victim computer. The amount of computers can range from a handful to thousands. Although DoS and DDoS attacks are easy to spot and mitigate however, the power that a successful attack has is tremendous. A recent notable example was the DDoS attack against Dyn a DNS provider. 
+Network Sniffing: As the name implies we are sniffing the network to see what is going on in the network. We can sniff both wireless and wired networks however, with wired networks there are a couple exceptions. Wireless networks are the easiest ones to sniff.  One can just sit on their laptop and start up many readily available tools like, Wireshark. It is free and full of guides on the internet on how to use it. Wired network sniffing however, is more difficult. On modern networks, we have devices called switches. These devices route packets to only the destined host. Even if I plugged into a port on the switch and got my packet sniffer running it wouldn’t make a difference. I am still seeing only the traffic destined for my computer. The only way around this if there is a network tap on the network or port mirroring is enabled on the switch. Port mirroring means that one port on the switch has all the traffic sent to it however, to access that port you need physical access to the switch.
+Session Hijacking: A attacker attempts to take over a session between two computers by impersonating one of them. This can be done by sniffing the cookies between both computers. The attacker then tries to impersonate the computer of his/her choice.
+Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. 
+
+
+
+Malware on Networks
+
+Countermeasures
