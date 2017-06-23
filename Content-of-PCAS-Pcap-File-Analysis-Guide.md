@@ -86,12 +86,14 @@ When looking through a pcap file for malware is a difficult task. However, there
 Countermeasures
 
 Most organizations will experience a security incident of some kind however, it is just a question of when. 
-Having a proactive stance on is critical in today's internet environment to prevent security incidents.
+Having a proactive stance on is critical in today's internet environment to prevent security incidents. A layered security approach is standard for protecting someones network.
 
 * Updates: Did you keeping your operating system and software up to date can help prevent common malware form infecting your network and costing thousands? For example, the WannaCry ransomware can be defeated with a simple Windows update. Most modern operating systems can be set to do automatic updates so outside work hours so, they don't interfere with employees trying to work.
 
-* Modern Operating Systems: 
+* Modern Operating Systems:(Need to think of a description not so mean.) 
 
-* Anti-virus Solutions:
+* Anti-virus Solutions: Anti-virus solutions is a key layer of defense against malware. It prevents known infections from infecting your computer. There are many to choose from and most anti-virus companies make enterprise versions of their anti-virus software that can scale well for many computers. 
 
-* Encryption: 
+* Encryption:
+
+* User Awareness:  
