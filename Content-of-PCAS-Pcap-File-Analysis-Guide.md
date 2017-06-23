@@ -48,17 +48,8 @@ Common Protocols
 
 
 
-Quick Reference Port Table
-Protocol	Port	Comment
-FTP	20, 21	Was commonly used for transferring files but, is now insecure. Use SFTP instead.
-Telnet	23	Was commonly used for remote administration but, is now insecure. Use SSH instead.
-SSH, SCP, SFTP	22	Secure versions of FTP and Telnet.
-SMTP	25	Transfers email across servers unencrypted. Can be made more secure.
-DNS	53	Translates hostnames in ip addresses.
-DHCP	67	Assigns requesting hosts on the network configuration.
-HTTP	80	Transfers web pages over the internet insecurely.
-HTTPS	443	Encrypts the transfer of web pages.
-SNMP	161, 162	Manages network devices like switches and routers.
+Quick Reference Port Table (Doesn't show up neatly, will need to figure out another way to import it.)
+
     
 
 Network Attacks
@@ -88,6 +79,6 @@ Malware in Pcap Files
 
 When looking through a pcap file for malware is a difficult task. However, there are a couple things we can look for when analyzing a pcap file.
 
-* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. 
+* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request(Will Cite).   
 
 Countermeasures
