@@ -1,4 +1,4 @@
-PCAS Project Pcap File Analysis Guide
+# PCAS Project Pcap File Analysis Guide
 
 (Insert Tables of Contents around here somewhere)
 
@@ -19,7 +19,7 @@ PCAS Project Pcap File Analysis Guide
 
 
 
-Introduction
+# Introduction
 	Pcap file analysis plays a key role in monitoring a network for potential threats or for looking for ways to make your network more secure. In pcap file analysis we capture some network traffic off the network and look at it with some software. In this project, we are using Apache Spot however, for single capture sessions Wireshark is a popular alternative.
 
 Common Protocols
@@ -52,7 +52,7 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 
     
 
-Network Attacks
+# Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
 •	Denial-of-Service attack: ARP spoofing can be used to link ip addresses to an attackers MAC address to deny any traffic intend for those computers to reach their destination. In a Distributed Denial of Service Attack the attacker could link multiple ip addresses to one webserver and overwhelm it with traffic from the other host.
 
@@ -71,11 +71,11 @@ Brute Forcing: Brute forcing is the act of guessing someone’s login informatio
 
 
 
-Introduction to Malware
+# Introduction to Malware
 
 Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
 
-Malware in Pcap Files
+# Malware in Pcap Files
 
 When looking through a pcap file for malware is a difficult task. However, there are a couple things we can look for when analyzing a pcap file.
 
@@ -85,7 +85,7 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 *(Will add more content)   
 
-Countermeasures
+# Prevention
 
 Most organizations will experience a security incident of some kind however, it is just a question of when. 
 Having a proactive stance on is critical in today's internet environment to prevent security incidents. A layered security approach is standard for protecting someones network.
@@ -98,4 +98,4 @@ Having a proactive stance on is critical in today's internet environment to prev
 
 * Encryption: Encrypting a connection or message verifies confidentiality of it. This prevents any authorized third party from listening in. Older versions of SSL and TLS are vulnerable to the Heartbleed bug.
 
-* User Awareness: Spending millions of dollars on fancy NIDS and firewalls is only half of the equation when it comes to cyber security. Educating your users in an engaging manner is critical because 
+* User Awareness: Spending millions of dollars on fancy NIDS and firewalls is only half of the equation when it comes to cyber security. Educating your users in an engaging manner is critical because uneducated users are the primary targets for spear phishing. Making users understand that they apart of the whole security solution and getting them to care is again critical.  
