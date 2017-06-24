@@ -81,7 +81,9 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request(Will Cite).
 
-* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions.   
+* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions.
+
+*(Will add more content)   
 
 Countermeasures
 
@@ -94,6 +96,6 @@ Having a proactive stance on is critical in today's internet environment to prev
 
 * Anti-virus Solutions: Anti-virus solutions is a key layer of defense against malware. It prevents known infections from infecting your computer. There are many to choose from and most anti-virus companies make enterprise versions of their anti-virus software that can scale well for many computers. 
 
-* Encryption:
+* Encryption: Encrypting a connection or message verifies confidentiality of it. This prevents any authorized third party from listening in. Older versions of SSL and TLS are vulnerable to the Heartbleed bug.
 
-* User Awareness:  
+* User Awareness: Spending millions of dollars on fancy NIDS and firewalls is only half of the equation when it comes to cyber security. Educating your users in an engaging manner is critical because 
