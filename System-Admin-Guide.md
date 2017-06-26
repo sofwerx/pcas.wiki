@@ -1,8 +1,6 @@
 ## Beginning stages of the System Admin Guide
 
 # Introduction
-Moloch is a program similar to Wireshark that can display network packets to a user. It can be paired with Elasticsearch, a databasing storage program, and an IDS such as Snort. The files that Moloch creates can be saved as either a PCAP or CSV file. PCAP files can be viewed in Wireshark for further information about the packets that were collected.
-
-This program can also be placed in a clustered environment for faster processing and greater storage.
+A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This is so the user can quickly install and remove the program at will as well as be able to neatly use the same hardware for other things besides the Moloch service.
 
 # Cluster Setup
