@@ -4,7 +4,7 @@ Prerequisites: Docker https://docs.docker.com/engine/installation/
 The following steps will help setup a working Moloch Docker Container:
 1. docker pull asaporito/moloch
 2. docker run --rm --privileged -v /:/host asaporito/moloch setup
-3. docker run -d --net="host" --name moloch --security-opt seccomp=unconfined --tmpfs /run -v /sys/fs/cgroup:/sys/fs/cgroup:ro -t asaporito/moloch
+3. docker run -d --net="host" --name moloch --security-opt seccomp=unconfined --tmpfs /run -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /data/moloch/raw:/home/pcasStorage -t asaporito/moloch
 4. docker exec -it moloch /bin/bash
 5. /data/moloch/bin/Configure
 6. set the interface to the one you want to monitor (i.e eth0)
