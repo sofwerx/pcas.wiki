@@ -1,1 +1,0 @@
-## Beginning stages of the Packet Capturing Guide using Apache Spot
