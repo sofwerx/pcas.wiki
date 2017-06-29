@@ -1,9 +1,9 @@
 
-****# # # # # # # Moloch****
-****# # # # # # Moloch Wiki Links:****
-****# # # # # # https://github.com/aol/moloch****
-****# # # # # # https://github.com/aol/moloch/wiki/API****
-****# # # # # # https://github.com/aol/moloch/wiki/FAQ****
+Moloch
+Moloch Wiki Links:
+https://github.com/aol/moloch
+https://github.com/aol/moloch/wiki/API
+https://github.com/aol/moloch/wiki/FAQ
 
 ****# # # # # # Docker Moloch Installation: ****
 ****# # # # # # Please visit https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax****
