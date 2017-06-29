@@ -53,6 +53,7 @@ Make sure the network card is configured correctly by increasing the ring buf to
 Set ring buf size, see max with ethool -g eth0
 ethtool -G eth0 rx 4096 tx 4096
 Turn off feature, see available features with ethtool -k eth0
+
 ethtool -K eth0 rx off tx off gs off tso off gso off
 
 
