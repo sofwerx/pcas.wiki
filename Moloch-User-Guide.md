@@ -5,7 +5,7 @@ https://github.com/aol/moloch
 https://github.com/aol/moloch/wiki/API
 https://github.com/aol/moloch/wiki/FAQ
 
-Standard Moloch Installation Guide (If not wanting to use docker container):
+Standard Moloch Installation Guide (If not wanting to use the Moloch docker container):
 1. Sudo apt-get install zip
 
 2. Sudo add-apt-repository papa:webupd8team/java
