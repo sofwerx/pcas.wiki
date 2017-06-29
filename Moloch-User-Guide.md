@@ -5,7 +5,58 @@ https://github.com/aol/moloch
 https://github.com/aol/moloch/wiki/API
 https://github.com/aol/moloch/wiki/FAQ
 
-Standard Moloch Installation Guide:
+Standard Moloch Installation Guide (If not wanting to use docker container):
+1. Sudo apt-get install zip
+
+2. Sudo add-apt-repository papa:webupd8team/java
+
+3. Sudo apt-get update
+
+4. Sudo apt-get upgrade
+
+5. Sudo apt-get dist-upgrade
+
+6. Sudo apt-get install oracle-java8-installer
+
+7. Wget http://files.molo.ch/builds/ubuntu-16.04/moloch_0.17.0-1_amd64.deb
+
+8. Sudo apt-get install -f
+
+9. Sudo dpkg -i moloch_0.17.0-1_amd64.deb
+
+10. Cat /data/moloch/README.txt
+
+11. Ifconfig (observe the first network interface on the left and take note of the IP Address)
+
+12. Sudo nano /data/moloch/etc/config.ini
+(Replace eth1 with the network interface observed in the previous step)
+
+13. Sudo /data/moloch/bin/Configure (input the same network interface used in previous step)
+
+14. Wget https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.4.0/elasticsearch-2.4.0.deb
+
+15. Sudo dpkg -i elasticsearch-2.4.0.deb
+
+16. Sudo systemctl enable elasticsearch.service
+
+17. Sudo systemctl start elasticsearch.service
+
+18. Sudo systemctl status elasticsearch.service (make sure it is active and running)
+
+19. Sudo /data/moloch/db/db.pl http://localhost:9200 init
+
+20. Sudo /data/moloch/bin/moloch_add_user.sh admin admin "your password" --admin
+
+21. Sudo systemctl start molochcapture.service
+
+22. Sudo systemctl status molochcapture.service (make sure it is active and running)
+
+23. Sudo systemctl start molochviewer.service
+
+24. Sudo systemctl status molochviewer.service (make sure it is active and running)
+
+25. Visit in browser http://(Your IP Address noted in step 11):8005
+(Enter credentials you created from step 20)
 
 Common bugs that may need to be addressed:
 
