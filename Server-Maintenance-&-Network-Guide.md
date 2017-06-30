@@ -1,2 +1,4 @@
 # Cluster Networking
-Moloch takes in packets from a tap connected to server2. The packets are stored using Elasticsearch also located on server2 which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
+Moloch takes in packets from a tap connected to a server. The packets are stored using Elasticsearch also located on the same server which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
+
+The web UI is accessible through the public domain. This is achieved through a nginx reverse proxy in a docker container located on our gateway server. Iptables on the server with the moloch docker container must be disabled in order to have a connection to the web UI.
