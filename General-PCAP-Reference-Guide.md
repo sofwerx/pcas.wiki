@@ -15,3 +15,6 @@ RST – Reset the connection (Seen on rejected connections)
 SYN – Synchronize sequence numbers (Seen on new connections)
     
 FIN – No more data from sender (Seen after a connection is closed)
+
+# TLS/SSL Handshake Diagram
+![Imgur](http://i.imgur.com/6QrlpsL.jpg)
