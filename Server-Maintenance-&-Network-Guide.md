@@ -5,5 +5,6 @@ The web UI is accessible through the public domain. This is achieved through a n
 
 # Network Diagram
 
-[Imgur](http://i.imgur.com/IDcotny.png)
+![NetworkDiagram](http://i.imgur.com/IDcotny.png)
+
 This diagram shows the three primary networks in the area as well as a computer with a static ip on the WAN. For testing purposes we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up the malicious traffic across networks, we have made server6.com the control center for this virus.
