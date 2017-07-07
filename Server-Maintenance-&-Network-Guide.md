@@ -1,3 +1,6 @@
+# Server Maintenance
+
+
 # Cluster Networking
 The Moloch docker container takes in packets from a tap connected to a server. The packets are stored using Elasticsearch also located on the same server which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
 
