@@ -1,7 +1,6 @@
 # TCP Flags
-    CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment   
-
-              with the ECE flag set (added to header by RFC 3168).
+    CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segmen   
+with the ECE flag set (added to header by RFC 3168).
     ECE (ECN-Echo) – indicate that the TCP peer is ECN capable during 3-way handshake (added to header by RFC 3168).
     URG – indicates that the URGent pointer field is significant
     ACK – indicates that the ACKnowledgment field is significant (Sometimes abbreviated by tcpdump as ".")
