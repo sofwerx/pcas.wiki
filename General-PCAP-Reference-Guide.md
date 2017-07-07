@@ -18,3 +18,6 @@ FIN – No more data from sender (Seen after a connection is closed)
 
 # TLS/SSL Handshake Diagram
 ![Imgur](http://i.imgur.com/6QrlpsL.jpg)
+
+# SSH Handshake Diagram
+![Imgur](http://i.imgur.com/LyQWyfV.png)
