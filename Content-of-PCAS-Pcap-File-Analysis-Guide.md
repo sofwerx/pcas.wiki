@@ -27,13 +27,17 @@ Before we look at examples of malicious traffic let’s look at a couple of netw
 
 •	 Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices like, routers and switches. SNMP agents on the network devices send errors and other information back to a server running SNMP management software. The first two versions of SNMP v1 and v2 had security flaws. Both versions should not be used on any network. SNMPv3 however, is much better using encryption to keep the data send back to the SNMP server confidential. It also uses authentication to verify the sender of the data.
 
-
-
-
 Quick Reference Port Table (Doesn't show up neatly, will need to figure out another way to import it.)
 
-# Taking a Baseline    
+# Protocol Handshakes
 
+# Taking a Baseline   
+
+Having a good network baseline is critical for being able to identify out of place traffic on your network. There are many tools to help get a good baseline of your network. Here I will outline a general methodogly that can be applied to help you plan a good network baseline.
+
+1. Planning: Determine what should be and not on your network.  Make sure that there is diagram outlining your network and any special properties that a device might have like, a switch having prioprity bandwidth.
+
+2. Divide: If your network is large enough taking a entire baseline of it would be challenging. It is reccomended to divide your into several parts and only base line your core services. This might include central switches, proxies, emal servers, and network security devices.
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
