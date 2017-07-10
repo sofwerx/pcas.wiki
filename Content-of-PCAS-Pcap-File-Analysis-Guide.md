@@ -65,19 +65,18 @@ Malware operates just like any other computer program however, it has no benefit
 
 # Malware in Pcap Files
 
-When looking through a pcap file for malware is a difficult task. However, there are a couple things we can look for when analyzing a pcap file.
+Analyzing a pcap file for malware is an interesting task. There is no definetive method for finding malware however, there are a couple ways to narrow the search.
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
 
-* Old Protocols
+* Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example,  
 
 * Odd protocols
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
-
-<span style="color:red">*Infected Host ip:192.168.116.149*</span>  
-
-
+ 
+Target IP:192.168.116.138
+Attacker IP: 192.168.116.149
 1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Cite)
 2. Wannacry then checks the target's architecture and SMB version.(Cite)
 3. The exploit is then attempted.
