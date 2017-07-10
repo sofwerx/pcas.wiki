@@ -36,7 +36,7 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
-!<blockquote class="imgur-embed-pub" lang="en" data-id="8q4NIfM"><a href="//imgur.com/8q4NIfM"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Imgur](http://i.imgur.com/8q4NIfM.png?1)
   
 •	Man-in-the-Middle: In a normal network connection the host is communicating directly with a server. However, in a man in the middle attack the attacker will try to get in between you and the server. This attack can be used to intercept authentication credentails, ssl certifications, and more.   
 
