@@ -17,9 +17,9 @@ In modern computer networking, two main Internet protocols are commonly used: Tr
 
 * Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart, FTP. However, its uses SSH mechanisms to encrypt its connection and provide better integrity to the data.
 
-* Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and is responsible for transferring mail between servers. Other mail protocols like POP3 is used to download email from those servers. SMTP by default does not provide any encryption and thus your emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL or TLS.
+* Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and is responsible for transferring mail between servers. Other mail protocols suc as POP3 are used to download email from those servers. SMTP, by default does not provide any encryption and thus emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL (Secure Socket Layer) or TLS (Transport Layer Security), which are cryptographic protocols that provide communications security over computer networks.
 
-* Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into ip addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the url and queries a server asking it for the ip address.
+* Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into IP addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the URL and queries a server asking it for the IP address.
 
 * Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet, and other information. DHCP can be turned off and then you would have to manually input a networking configuration.
 
