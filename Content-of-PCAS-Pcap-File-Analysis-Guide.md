@@ -71,7 +71,7 @@ Having a proactive stance on is critical in today's internet environment to prev
 
 * Updates: Did you keeping your operating system and software up to date can help prevent common malware form infecting your network and costing thousands? For example, the WannaCry ransomware can be defeated with a simple Windows update. Most modern operating systems can be set to do automatic updates so outside work hours so, they don't interfere with employees trying to work.
 
-* Modern Operating Systems:(Need to think of a description not so mean.) 
+* Modern Operating Systems: Have the latest os version is paramount to a layered defense approach. It provides the latest in bug fixes, updates, and best pratices. Older os'es are more vulnerable because they have been out longer therefor attackers have had more time to find vulnerabilities in the os. 
 
 * Anti-virus Solutions: Anti-virus solutions is a key layer of defense against malware. It prevents known infections from infecting your computer. There are many to choose from and most anti-virus companies make enterprise versions of their anti-virus software that can scale well for many computers. 
 
