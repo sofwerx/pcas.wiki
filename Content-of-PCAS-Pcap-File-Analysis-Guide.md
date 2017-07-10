@@ -62,8 +62,6 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions. For example you could see a computer transfering files on FTP over to a remote ip. FTP is a outdated and unsecure protocol, this is usaully a sign that something is going on and should be investigated.(Add .pcap photo and explaination)
 
-*  
-
 # Prevention
 
 Most organizations will experience a security incident of some kind however, it is just a question of when. 
