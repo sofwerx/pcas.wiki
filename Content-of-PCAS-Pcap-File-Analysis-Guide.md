@@ -38,8 +38,8 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
 Attacker MAC: 54:52:55:53:54:1f
-Here we see the attacker is broadcasting falsified ARP messeges over the netowrk.
-After the broadcasting we can see that the hosts now think every host is the attacker and send all their traffic to him. 
+Here we see the attacker is broadcasting falsified ARP messeges over the network.
+
   
 •	Man-in-the-Middle: In a normal network connection the host is communicating directly with a server. However, in a man in the middle attack the attacker will try to get in between you and the server. This attack can be used to intercept authentication credentails, ssl certifications, and more.   
 
@@ -63,7 +63,8 @@ A SYN flood is shown here
 
 * Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. (Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
-Someone brute forcing SSH, most likely guessing passwords
+Someone brute forcing SSH, most likely guessing passwords  
+
 # Introduction to Malware
 
 Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
@@ -72,7 +73,7 @@ Malware operates just like any other computer program however, it has no benefit
 
 Analyzing a pcap file for malware is an interesting task. There is no definetive method for finding malware however, there are a couple ways to narrow the search.
 
-* Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
+* Odd DNS request: Some malware will connect to command and control server or a server that is related to their function. For example, lets say you notice dns request for Bitcoin.org and you know bitcoin mining is not allowed on your network. This could be a sign there is something more going on and it should be investigated.
 
 * Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network it might be something to take a look at.  
 
@@ -80,9 +81,11 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
-Target IP:192.168.116.138
-Attacker IP: 192.168.116.149
-1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Cite)
-2. Wannacry then checks the target's architecture and SMB version.(Cite)
+Target IP:192.168.116.138  
+
+Attacker IP: 192.168.116.149  
+
+1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Malwarebytes, 2017)
+2. Wannacry then checks the target's architecture and SMB version.(Malwarebytes, 2017)
 3. The exploit is then attempted.
 4. It is successfull full and newly infected host moves on checking another host on the network.
