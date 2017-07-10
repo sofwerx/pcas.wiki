@@ -69,5 +69,15 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
 
-* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions. For example you could see a computer transfering files on FTP over to a remote ip. FTP is a outdated and unsecure protocol, this is usaully a sign that something is going on and should be investigated.(Add .pcap photo and explaination)
+* Old Protocols
 
+* Odd protocols
+
+* Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
+
+Infected host IP:<span style="color:blue">some *blue* txt</span>
+Target host IP:
+1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Cite)
+2. Wannacry then checks the target's architecture and SMB version.(Cite)
+3. The exploit is then attempted.
+4. It is successfull full and newly infected host moves on checking another host on the network.
