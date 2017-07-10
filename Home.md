@@ -1,4 +1,4 @@
-### Welcome to the Packet Capturing Analysis (PCAS) wiki! 
+### Welcome to the Packet Capturing Analysis (PCAS) Wiki! 
 
 The following consists of documentation, user guides and diagrams for SOFWERX's PCAS project. 
 
