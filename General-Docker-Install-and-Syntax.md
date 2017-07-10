@@ -9,7 +9,7 @@ A container consists of an entire runtime environment (an application, plus all 
 
 ### Docker Install  
 
-1. Install dependencies for docker and make sure your OS is up to date.
+1. Install dependencies for docker and confirm the operating system is up to date.
    * Centos: yum install -y yum-utils device-mapper-persistent-data lvm2  
 
    * Ubuntu: apt-get install \\ \
@@ -34,7 +34,7 @@ A container consists of an entire runtime environment (an application, plus all 
    * Ubuntu: apt-get install docker-ce
 
 
-# General Syntax
+### General Syntax
 
 * docker ps # List all containers created. Includes useful information.
 
