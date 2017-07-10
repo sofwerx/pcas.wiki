@@ -15,16 +15,16 @@ For Centos:
     `yum install -y yum-utils device-mapper-persistent-data lvm2`  
 
 For Ubuntu: 
-    `apt-get install \\ \`
-    `apt-transport-https \\ \`
-    `ca-certificates \\ \`
-    `curl \\ \`
+`    apt-get install`
+    `apt-transport-https`
+    `ca-certificates `
+    `curl`
     `software-properties-common`
 
 2. Install Docker Repo/Key
 
-    `yum-config-manager \\ \`
-    `--add-repo \\ \`
+    `yum-config-manager`
+    `--add-repo`
     `https://download.docker.com/linux/centos/docker-ce.repo ` 
 
 For Ubuntu: 
