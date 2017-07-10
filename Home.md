@@ -1,4 +1,4 @@
-                                ![](http://molo.ch/moloch_2x2.png)
+![](http://molo.ch/moloch_2x2.png)
 ### Welcome to the Packet Capturing Analysis (PCAS) Wiki! 
 
 * [**System Admin Guide**](https://github.com/sofwerx/pcas/wiki/System-Admin-Guide) - Hardware Setup, Software Setup, and Data Flow Diagrams
