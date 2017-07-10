@@ -75,9 +75,9 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
 
-<span style="color:red">Infected Host ip:192.168.116.149</span>  
+<span style="color:red">*Infected Host ip:192.168.116.149*</span>  
 
-Target host IP:
+
 1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Cite)
 2. Wannacry then checks the target's architecture and SMB version.(Cite)
 3. The exploit is then attempted.
