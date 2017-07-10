@@ -11,3 +11,12 @@ The web UI is accessible through the public domain. This is achieved through a n
 ![NetworkDiagram](http://i.imgur.com/IDcotny.png)
 
 This diagram shows the three primary networks in the area as well as a computer with a static ip on the WAN. For testing purposes we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up the malicious traffic across networks, we have made server6.com the control center for this virus.
+
+# NGINX Docker Container
+
+Installation:(might want to use sudo if not root)
+1. docker pull linuxserver/letsencrypt
+2. docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=<your email here> -e URL=<domain name here> -p 443:443 -e TZ=America/New_York linuxserver/letsencrypt
+3. docker stop proxy
+4. cd /var/lib/proxy
+5. 
