@@ -1,28 +1,10 @@
 # PCAS Project Pcap File Analysis Guide
 
-Insert Tables of Contents around here somewhere
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Introduction
 	Pcap file analysis plays a key role in monitoring a network for potential threats or for looking for ways to make your network more secure. In pcap file analysis we capture some network traffic off the network and look at it with some software. In this project, we are experimenting with a couple open source however, for single capture sessions Wireshark is a popular option.
 
-Common Protocols
+# Common Protocols
 	Before we look at examples of malicious traffic let’s look at a couple of networking protocols that you need to be familiar with. In modern computer networking, we have two kinds of protocols Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for a reliable message delivery for protocols that need to transmit time sensitive traffic to another host. UDP on the other hand just sends packets. This means that packets can be sent quicker but, you run the risk of some packets being lost. In that case the sending computer would retransmit.
 	
 •	File Transfer Protocol (FTP): FTP runs on port 20 and 21. Like the name implies we use this protocol to transfer files from client to server or vice versa. However, we don’t use it anymore because it is not secure protocol. Everything in FTP is sent clear text and can be sniffed off the network. It is recommended to use SFTP instead.
@@ -81,9 +63,9 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request(Will Cite).
 
-* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions.
+* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions. For example you could see a computer transfering files on FTP over to a remote ip. FTP is a outdated and unsecure protocol, this is usaully a sign that something is going on and should be investigated.
 
-*(Will add more content)   
+*  
 
 # Prevention
 
