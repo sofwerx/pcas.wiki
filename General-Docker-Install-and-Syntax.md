@@ -27,7 +27,6 @@ A container consists of an entire runtime environment (an application, plus all 
 
    * Ubuntu: curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
    
-   * Update your respective operating system.
    * For Centos operating system, also run: yum makecache fast  
 
 3. Install Docker
