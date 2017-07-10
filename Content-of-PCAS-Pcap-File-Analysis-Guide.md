@@ -1,31 +1,32 @@
-# PCAS Project pcap (packet capture) File Analysis Guide
+# PCAS Project Pcap File Analysis Guide
 
 
-## Introduction
-Pcap file analysis plays a key role in monitoring a network for potential threats and identifying methods to make a network more secure. In pcap file analysis, network traffic is captured off the network and analyzed with various software tools. Multiple open source options are experimented with throughout this project. However, for single capture sessions, Wireshark is a popular option.
+# Introduction
+Pcap file analysis plays a key role in monitoring a network for potential threats or for looking for ways to make your network more secure. In pcap file analysis we capture some network traffic off the network and look at it with some software. In this project, we are experimenting with a couple open source however, for single capture sessions Wireshark is a popular option.
 
-## Common Protocols
-In modern computer networking, two main Internet protocols are commonly used: Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for reliable message delivery for time sensitive traffic to a host. UDP on the other hand just sends packets, which means the packets can be sent faster. However, some packets may be lost and the sending computer would need retransmit the packets. Other important protocols to understand include: 
+# Common Protocols
+Before we look at examples of malicious traffic let’s look at a couple of networking protocols that you need to be familiar with. In modern computer networking, we have two kinds of protocols Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for a reliable message delivery for protocols that need to transmit time sensitive traffic to another host. UDP on the other hand just sends packets. This means that packets can be sent quicker but, you run the risk of some packets being lost. In that case the sending computer would retransmit.
 	
-* File Transfer Protocol (FTP): FTP runs on port 20 and 21. Like the name implies, this protocol is used to transfer files from a client to a server or vice versa. However, it is infrequently used because it is not secure. With FTP, data is sent as clear text (readable data transmitted or stored “in the clear”) and can be sniffed, or captured, off the network. It is recommended to use SFTP (Secure FTP) instead.
+•	File Transfer Protocol (FTP): FTP runs on port 20 and 21. Like the name implies we use this protocol to transfer files from client to server or vice versa. However, we don’t use it anymore because it is not secure protocol. Everything in FTP is sent clear text and can be sniffed off the network. It is recommended to use SFTP instead.
 
-* Telnet: Telnet runs on port 23 and it allows for remote administration of networking devices such as routers and switches. However, data is sent as clear text. In this case, credentials that a network uses to login can be captured, allowing unauthorized access. It is recommended to use its secure alternative Secure Socket Host (SSH).
+•	Telnet: Telnet runs on port 23 and it allows for remote administration of networking devices like routers and switches. However, like FTP we do not use it anymore because it sends everything clear text. In this case, you could grab the credentials that a network uses to login into the switch and an attacker could login in. It is recommended to use its secure alternative SSH.
 
-* Secure Socket Host (SSH): SSH runs on port 22 and is an encryption protocol that allows for secure remote administration of networking devices. This protocol provides confidentiality by encryption and integrity by using hashing techniques (hashing is the transformation of a string of characters into a shorter, fixed-length value or key that represents the original string).
+•	Secure Socket Host (SSH): SSH runs on port 22 and it an encryption protocol that allows for secure remote administration of networking devices. This protocol was a step forward because it provides confidentiality by encryption and integrity by using hashing techniques.
 
-* Secure Copy Protocol (SCP):  SCP runs on port 22 and it allows for file transfer between hosts across a network. It uses the same mechanisms that SSH uses, so data is transferred confidentiality and integrity is ensured.
+•	Secure Copy Protocol (SCP):  SCP runs on port 22 and it allows for file transfer between hosts across a network. It uses the same mechanisms that SSH uses so, when the data is transferred confidentiality and integrity are ensured.
 
-* Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart, FTP. However, its uses SSH mechanisms to encrypt its connection and provide better integrity to the data.
+•	Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart FTP. However, its uses SSH mechanisms to encrypt its connection and provide better integrity to the data.
 
-* Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and is responsible for transferring mail between servers. Other mail protocols suc as POP3 are used to download email from those servers. SMTP, by default does not provide any encryption and thus emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL (Secure Socket Layer) or TLS (Transport Layer Security), which are cryptographic protocols that provide communications security over computer networks.
+•	Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and it is the protocol responsible for transferring mail between servers. Other mail protocols like POP3 is used to download email from those servers. SMTP by default does not provide any encryption and thus your emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL or TLS.
 
-* Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into IP addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the URL and queries a server asking it for the IP address.
+•	Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into ip addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the url and queries a server asking it for the ip address.
 
-* Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet, and other information. DHCP can be turned off and then you would have to manually input a networking configuration.
+•	Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet, and other information. DHCP can be turned off and then you would have to manually input a networking configuration.
 
-* Hyper Text Transfer Protocol (HTTP): HTTP runs on port 80 and is used to transfer webpages over the internet. By default, http is not encrypted and all webpages you visit can see seen if someone is looking. This is a pain when trying to send sensitive information across the internet. However, this is solved by using an encryption protocol with HTTP. We call this Hyper Text Transfer Protocol Secure or HTTPS for short. HTTPS operates on port 443 and uses TLS or SSL commonly for encryption.
+•	Hyper Text Transfer Protocol (HTTP): HTTP runs on port 80 and is used to transfer webpages over the internet. By default, http is not encrypted and all webpages you visit can see seen if someone is looking. This is a pain when trying to send sensitive information across the internet. However, this is solved by using an encryption protocol with HTTP. We call this Hyper Text Transfer Protocol Secure or HTTPS for short. HTTPS operates on port 443 and uses TLS or SSL commonly for encryption.
 
-* Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices like, routers and switches. SNMP agents on the network devices send errors and other information back to a server running SNMP management software. The first two versions of SNMP v1 and v2 had security flaws. Both versions should not be used on any network. SNMPv3 however, is much better using encryption to keep the data send back to the SNMP server confidential. It also uses authentication to verify the sender of the data.
+•	 Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices like, routers and switches. SNMP agents on the network devices send errors and other information back to a server running SNMP management software. The first two versions of SNMP v1 and v2 had security flaws. Both versions should not be used on any network. SNMPv3 however, is much better using encryption to keep the data send back to the SNMP server confidential. It also uses authentication to verify the sender of the data.
+
 
 
 
@@ -68,5 +69,15 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
 
-* Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions. For example you could see a computer transfering files on FTP over to a remote ip. FTP is a outdated and unsecure protocol, this is usaully a sign that something is going on and should be investigated.(Add .pcap photo and explaination)
+* Old Protocols
 
+* Odd protocols
+
+* Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
+
+<span style="color:red">Infected Host ip:192.168.116.149</span>
+Target host IP:
+1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Cite)
+2. Wannacry then checks the target's architecture and SMB version.(Cite)
+3. The exploit is then attempted.
+4. It is successfull full and newly infected host moves on checking another host on the network.
