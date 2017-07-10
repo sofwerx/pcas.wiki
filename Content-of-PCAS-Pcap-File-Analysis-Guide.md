@@ -75,17 +75,3 @@ When looking through a pcap file for malware is a difficult task. However, there
 
 * Old, Odd Protocols being used: Sometimes malware will use outdated or obscure protocols to do certain actions. For example you could see a computer transfering files on FTP over to a remote ip. FTP is a outdated and unsecure protocol, this is usaully a sign that something is going on and should be investigated.(Add .pcap photo and explaination)
 
-# Prevention
-
-Most organizations will experience a security incident of some kind however, it is just a question of when. 
-Having a proactive stance on is critical in today's internet environment to prevent security incidents. A layered security approach is standard for protecting someones network.
-
-* Updates: Did you keeping your operating system and software up to date can help prevent common malware form infecting your network and costing thousands? For example, the WannaCry ransomware can be defeated with a simple Windows update. Most modern operating systems can be set to do automatic updates so outside work hours so, they don't interfere with employees trying to work.
-
-* Modern Operating Systems: Have the latest os version is paramount to a layered defense approach. It provides the latest in bug fixes, updates, and best pratices. Older os'es are more vulnerable because they have been out longer therefor attackers have had more time to find vulnerabilities in the os. 
-
-* Anti-virus Solutions: Anti-virus solutions is a key layer of defense against malware. It prevents known infections from infecting your computer. There are many to choose from and most anti-virus companies make enterprise versions of their anti-virus software that can scale well for many computers. 
-
-* Encryption: Encrypting a connection or message verifies confidentiality of it. This prevents any authorized third party from listening in. Older versions of SSL and TLS are vulnerable to the Heartbleed bug.
-
-* User Awareness: Spending millions of dollars on fancy NIDS and firewalls is only half of the equation when it comes to cyber security. Educating your users in an engaging manner is critical because uneducated users are the primary targets for spear phishing. Making users understand that they apart of the whole security solution and getting them to care about security is again critical. For example, getting users to send your system admins emails they think are suspicious. Who cares if Bob sends you an email everyday to look at. Tell him thanks for the email and you will into it. Then Bob feels awesome and goes off to tell this friends about it. In turn increasing the chance that they will think before clicking a link.      
