@@ -56,12 +56,8 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 *Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.(Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/41QjmsX.png?1)
 
-* Network Sniffing: As the name implies we are sniffing the network to see what is going on in the network. We can sniff both wireless and wired networks however, with wired networks there are a couple exceptions. Wireless networks are the easiest ones to sniff.  One can just sit on their laptop and start up many readily available tools like, Wireshark. It is free and full of guides on the internet on how to use it. Wired network sniffing however, is more difficult. On modern networks, we have devices called switches. These devices route packets to only the destined host. Even if I plugged into a port on the switch and got my packet sniffer running it wouldn’t make a difference. I am still seeing only the traffic destined for my computer. The only way around this if there is a network tap on the network or port mirroring is enabled on the switch. Port mirroring means that one port on the switch has all the traffic sent to it however, to access that port you need physical access to the switch.
-
 * Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. (Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
-
-
 
 # Introduction to Malware
 
