@@ -15,30 +15,30 @@ For Centos:
     `yum install -y yum-utils device-mapper-persistent-data lvm2`  
 
 For Ubuntu: 
-`    apt-get install`
-    `apt-transport-https`
-    `ca-certificates `
-    `curl`
-    `software-properties-common`
+`    apt-get install \`
+    `apt-transport-https \`
+    `ca-certificates \`
+    `curl \`
+    `software-properties-common \`
 
 2. Install Docker Repo/Key
 
-    `yum-config-manager`
-    `--add-repo`
-    `https://download.docker.com/linux/centos/docker-ce.repo ` 
+    `yum-config-manager \`
+    `--add-repo \`
+    `https://download.docker.com/linux/centos/docker-ce.repo \` 
 
 For Ubuntu: 
-    `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+    `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add - \`
    
-For Centos operating system, also run: `yum makecache fast`  
+For Centos operating system, also run: `yum makecache fast \`  
 
 3. Install Docker
 
 For Centos:
-    `yum install docker-ce`
+    `yum install docker-ce \`
  
 For Ubuntu:
-    `apt-get install docker-ce`
+    `apt-get install docker-ce \`
 
 
 ### General Syntax
