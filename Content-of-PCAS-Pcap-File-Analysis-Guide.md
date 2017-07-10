@@ -37,11 +37,14 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
-
+Attacker MAC: 54:52:55:53:54:1f
+Here we see the attacker is broadcasting falsified ARP messeges over the netowrk.
+After the broadcasting we can see that the hosts now think every host is the attacker and send all their traffic to him. 
   
 •	Man-in-the-Middle: In a normal network connection the host is communicating directly with a server. However, in a man in the middle attack the attacker will try to get in between you and the server. This attack can be used to intercept authentication credentails, ssl certifications, and more.   
 
-•	Mapping a Network: There are many different tools and methods for mapping a network. I will focus on the methods of mapping instead of tools because there are many tools that can do this. The tcp-syn scan takes advantage of the handshake in tcp protocols. 
+•	Mapping a Network: There are many different tools and methods for mapping a network. I will focus on the methods of mapping instead of tools because there are many tools that can do this. The tcp-syn scan takes advantage of the handshake in tcp protocols.   
+
 *First the attacker computer sends a SYN packet to the target computer. If the computer replies with a SYN_ACK that means that the port is open. If the computer sends a RST packet that means that the port is closed. This could mean that there is no programing listening on that port or the firewall is blocking our connection.
 ![Imgur](http://i.imgur.com/OAjYLcq.png?1) 
 
@@ -52,10 +55,11 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 ![Imgur](http://i.imgur.com/mQ6PMFb.png?1)
  
 * A TCP-Null scan is where no flags are set in the packet and it is sent at the target's port. If the port is open some data should get sent back to the attacker. If the port is not open the target replies with RST-ACK closing the connection.
-[Imgur](http://i.imgur.com/LlGODiG.png?1)
+![Imgur](http://i.imgur.com/LlGODiG.png?1)
 
 *Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.(Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/41QjmsX.png?1)
+A SYN flood is shown here
 
 * Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. (Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
@@ -70,7 +74,7 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
 
-* Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer telnetting into a computer on your network it might be something to take a look at.  
+* Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network it might be something to take a look at.  
 
 * Odd protocols: 
 
