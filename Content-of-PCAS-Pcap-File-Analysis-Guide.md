@@ -36,15 +36,12 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
-
-•	Denial-of-Service attack: ARP spoofing can be used to link ip addresses to an attackers MAC address to deny any traffic intend for those computers to reach their destination. In a Distributed Denial of Service Attack the attacker could link multiple ip addresses to one webserver and overwhelm it with traffic from the other host.
-
+  
 •	Man-in-the-Middle: As touched on in DoS attacks how an attacker can route traffic to himself with ARP spoofing. The attacker could take that traffic modify it and send it to its destination.
 
-•	Mapping a Network: An attacker can send falsified ARP messages over the network to determine if there is a host at an ip address. Usually the attacker will go down the list of all available. 
-Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request.  
-
-* Distributed-Denial-of-Service attack (DDoS): Same principle as DoS attack expect there are multiple computers attacking one victim computer. The amount of computers can range from a handful to thousands. Although DoS and DDoS attacks are easy to spot and mitigate however, the power that a successful attack has is tremendous. A recent notable example was the DDoS attack against Dyn a DNS provider. 
+•	Mapping a Network: There are many different tools and methods for mapping a network. I will be focusing on Nmap because it is the most popular. 
+ 
+*Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.
 
 * Network Sniffing: As the name implies we are sniffing the network to see what is going on in the network. We can sniff both wireless and wired networks however, with wired networks there are a couple exceptions. Wireless networks are the easiest ones to sniff.  One can just sit on their laptop and start up many readily available tools like, Wireshark. It is free and full of guides on the internet on how to use it. Wired network sniffing however, is more difficult. On modern networks, we have devices called switches. These devices route packets to only the destined host. Even if I plugged into a port on the switch and got my packet sniffer running it wouldn’t make a difference. I am still seeing only the traffic destined for my computer. The only way around this if there is a network tap on the network or port mirroring is enabled on the switch. Port mirroring means that one port on the switch has all the traffic sent to it however, to access that port you need physical access to the switch.
 
