@@ -23,6 +23,8 @@ Installation: (might want to use sudo if not root)
 4. cd /var/lib/proxy
 5. cd site-confs
 6. edit the default file so that this block is present:
+
+
         server {
         listen 443 ssl default_server;
 
