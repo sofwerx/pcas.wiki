@@ -69,9 +69,9 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Odd DNS request: Most malware will connect back to a command and control server after successfully infecting a host. This could be for receiving instructions on what to do next or uploading stolen files. Since most malware will have more then one command and control server the malware will run a DNS request. This request will come back with an obscure ip address and domain name. This is where you can find definitive proof of malware. However, most of malware only send out a couple dns request.(Add .pcap photo and explaination)
 
-* Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example,  
+* Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer telnetting into a computer on your network it might be something to take a look at.  
 
-* Odd protocols
+* Odd protocols: 
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
