@@ -32,7 +32,7 @@ Before we look at examples of malicious traffic let’s look at a couple of netw
 
 Quick Reference Port Table (Doesn't show up neatly, will need to figure out another way to import it.)
 
-    
+# Taking a Baseline    
 
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
@@ -63,7 +63,7 @@ A SYN flood is shown here
 
 * Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. (Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
-
+Someone brute forcing SSH, most likely guessing passwords
 # Introduction to Malware
 
 Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
@@ -76,7 +76,7 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network it might be something to take a look at.  
 
-* Odd protocols: 
+* Odd protocols: (I will figure it out)
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
