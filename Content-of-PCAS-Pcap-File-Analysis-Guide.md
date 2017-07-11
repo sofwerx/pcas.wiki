@@ -110,6 +110,8 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Odd protocols: (I will figure it out)
 
+# Examples of Malware
+
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
 Target IP:192.168.116.138  
@@ -120,3 +122,5 @@ Attacker IP: 192.168.116.149
 2. Wannacry then checks the target's architecture and SMB version.(Malwarebytes, 2017)
 3. The exploit is then attempted.
 4. It is successfull full and newly infected host moves on checking another host on the network.
+
+![Imgur](http://i.imgur.com/sxLKyUm.png?1)
