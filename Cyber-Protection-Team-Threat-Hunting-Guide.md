@@ -1,6 +1,4 @@
-## Beginning stages of the Cyber Threat Hunting Guide
-
-# Cyber Threat Hunting – PCAS Guide
+# Introduction
 
 **I. WHAT IS CYBER THREAT HUNTING?**
 Cyber Threat Hunting in its simplest terms, is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
