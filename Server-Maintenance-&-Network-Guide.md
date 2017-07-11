@@ -1,33 +1,37 @@
 # Docker Cluster
 
-A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This is so the user can quickly install and remove the program at will as well as be able to neatly use the same hardware for other things besides the Moloch service.
+A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This allows users to quickly install and remove the program as well as neatly use the same hardware for other implementations besides the Moloch service.
 
 ## Cluster Networking
-The Moloch docker container takes in packets from a tap connected to a server. The packets are stored using Elasticsearch also located on the same server which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
+The Moloch docker container takes in packets from a tap connected to a server. The packets are stored using Elasticsearch, also located on the same server which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
 
-The web UI is accessible through the public domain. This is achieved through a nginx reverse proxy in a docker container located on our gateway server. Iptables on the server with the moloch docker container must be disabled in order to have a connection to the web UI.
+The web UI is accessible through the public domain. This is achieved through a nginx reverse proxy in a docker container located on our gateway server. Iptables (a user-space application program that allows a system administrator to configure the tables provided by the Linux kernel firewall (implemented as different Netfilter modules) and the chains and rules it stores) on the server that contains the Moloch docker container must be disabled in order to have a connection to the web UI.
 
 ## Cluster Setup
-We will be using three nodes for this cluster. One server will have a tap attached to it and will be used for packet capture and will have moloch installed onto a docker container. Another server will have Elasticsearch installed on it for storage of PCAP files. The third server will have nginx running on a docker container to reverse proxy connections into the moloch web gui located on the capture server.
+We will be using three nodes for this cluster. One server will have a tap attached to it and will be used for packet capture and will have Moloch installed onto a docker container. Another server will have Elasticsearch installed on it for storage of pcap files. The third server will have nginx running on a docker container to reverse proxy connections into the Moloch web GUI located on the capture server.
 
 All docker containers will be managed through either Puppet or Openshift.
 
-# Network Diagram
+## Network Diagram
 
 ![NetworkDiagram](http://i.imgur.com/IDcotny.png)
 
-This diagram shows the three primary networks in the area as well as a computer with a static ip on the WAN. For testing purposes we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up the malicious traffic across networks, we have made server6.com the control center for this virus.
+This diagram shows the three primary networks in the area as well as a computer with a static IP on the WAN (Wide Area Network). For testing purposes, we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up malicious traffic across networks, we have made server6.com the control center for this virus.
 
-# NGINX Docker Container
+### NGINX Docker Container
 
 Installation: (might want to use sudo if not root)
 
-
 1. docker pull linuxserver/letsencrypt
+
 2. docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencrypt
+
 3. docker stop proxy
+
 4. cd /var/lib/proxy
+
 5. cd site-confs
+
 6. edit the default file so that this block is present:
 
 
@@ -51,4 +55,5 @@ Installation: (might want to use sudo if not root)
                   proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
                   proxy_set_header   X-Forwarded-Host $server_name;
             }
+
 7. docker start proxy
