@@ -6,21 +6,22 @@ The following steps will help setup a working Moloch Docker Container:
 
 2. `docker run --rm --privileged -v /:/host asaporito/moloch setup`
 
-3. `docker run -d --net="host" --name moloch --security-opt seccomp=unconfined --tmpfs /run -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /home/pcasStorage:/data/moloch/raw -t asaporito/moloch`
+3. `docker run -d --net="host" --name moloch --security-opt seccomp=unconfined --tmpfs /run -v 
+    /sys/fs/cgroup:/sys/fs/cgroup:ro -v /home/pcasStorage:/data/moloch/raw -t asaporito/moloch`
 
 4. `docker exec -it moloch /bin/bash`
 
 5. `/data/moloch/bin/Configure`
 
-6. set the interface to the one you want to monitor (i.e eth0)
+6. Set the interface to the one you want to monitor (i.e eth0)
 
-7. for production use: type "no"
+7. Production use: "no"
 
-8. set encryption password to whatever you want
+8. Set encryption password to whatever you want
 
 9. `vi /data/moloch/etc/config.ini`
 
-10. change the interface=...... to the network you want to monitor
+10. Change the interface=...... to the network you want to monitor
 
 11. `systemctl start elasticsearch.service`
 
