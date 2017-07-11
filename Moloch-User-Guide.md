@@ -1,4 +1,7 @@
 ## Moloch Wiki Links:
+
+[Moloch Home](http://molo.ch/)
+
 [Moloch Github](https://github.com/aol/moloch)
 
 [Moloch Wiki](https://github.com/aol/moloch/wiki)
