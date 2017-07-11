@@ -59,6 +59,7 @@ The SSL or TLS handshake enables the SSL or TLS client and server to establish t
 
 ![Imgur](http://i.imgur.com/6QrlpsL.jpg)
 
+
 ### SSH Handshake Diagram
 
 A cryptographic handshake is made so that the client can verify that it is communicating with the correct server.
@@ -87,8 +88,7 @@ Network baselining involves measuring the performance of a network during real-t
 
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
 
-_Attacker MAC: 54:52:55:53:54:1f_  
-_Here we see the attacker is broadcasting falsified ARP messeges over the network_   
+_Attacker MAC: 54:52:55:53:54:1f. Here we see the attacker is broadcasting falsified ARP messeges over the network_   
 
 1. The attacking computer sends a SYN packet to the target computer. If the target computer replies with a SYN_ACK, that means that the port is open. If the target computer replies a RST packet, that means that the port is closed. This could mean that there is no programming listening on that port or the firewall is blocking our connection.
 
@@ -110,37 +110,34 @@ _Here we see the attacker is broadcasting falsified ARP messeges over the networ
 
 ![Imgur](http://i.imgur.com/41QjmsX.png?1)
 
-_A SYN flood_
-
 * **Brute Forcing:** Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages will not let a user login more than a few times within a certain time frame. Servers can usually limit the amount of consecutively login attempts. 
 
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
 
-_Brute forcing SSH, most likely guessing passwords_  
 
 ## Introduction to Malware
 
-Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
+Malware operates just like any other computer program. However, it has no benefit and is malicious. Since all malware operates like a program it is difficult to identify if malware is on your network just by looking through a pcap file. Other security solutions should be used in conjunction such as NIDS (Network Intrusion Detection System) and NIPS (Network Intrusion Protection System) as well as host antivirus solutions.  
 
-### Malware in Pcap Files
+### Malware in pcap Files
 
-Analyzing a pcap file for malware is an interesting task. There is no definetive method for finding malware however, there are a couple ways to narrow the search.
+There is no definitive method for finding malware while analyzing a pcap file. However, there are a couple ways to narrow the search.
 
-* **Odd DNS request:** Some malware will connect to command and control server or a server that is related to their function. For example, lets say you notice dns request for Bitcoin.org and you know bitcoin mining is not allowed on your network. This could be a sign there is something more going on and it should be investigated.
+* **Odd DNS request:** Some malware will connect to a command and control server or a server that is related to their function. For example, if a DNS request for Bitcoin.org  is found and you know bitcoin mining is not allowed on your network. 
 
-* **Old Protocols:** Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network it might be something to take a look at.  
+* **Old Protocols:** Modern networks usually will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network, it could be malicious.  
 
 ### Examples of Malware
 
-* Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
+* Ransomware: The goal of most ransomeware is to lock down the victims computer until a ransom, usually in bitcoins, is paid. Modern versions of ransomware encrypt your files or master boot record. Since the goal for the attackers is money ransomeware will try to spread within a network. Below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
 Target IP:192.168.116.138  
 
 Attacker IP: 192.168.116.149  
 
-1. The infected host checks another host to see if SMB is open. If so, the ransomware procceds.(Malwarebytes, 2017)
+1. The infected host checks another host to see if SMB (Server Message Block) is open. If it is, the ransomware procceds.(Malwarebytes, 2017)
 2. Wannacry then checks the target's architecture and SMB version.(Malwarebytes, 2017)
 3. The exploit is then attempted.
-4. It is successfull full and newly infected host moves on checking another host on the network.
+4. It is successful the newly infected host attempts to find another host to infect on the network.
 
 ![Imgur](http://i.imgur.com/sxLKyUm.png?1)
