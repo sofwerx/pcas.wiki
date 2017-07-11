@@ -31,7 +31,8 @@ Quick Reference Port Table (Doesn't show up neatly, will need to figure out anot
 
 # Protocol Handshakes
 * TCP Flags
-CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segmen   
+
+CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
 with the ECE flag set (added to header by RFC 3168).
     
 ECE (ECN-Echo) – indicate that the TCP peer is ECN capable during 3-way handshake (added to header by RFC 3168).
