@@ -30,6 +30,7 @@ Before we look at examples of malicious traffic let’s look at a couple of netw
 Quick Reference Port Table (Doesn't show up neatly, will need to figure out another way to import it.)
 
 # Protocol Handshakes
+Here are the 
 * TCP Flags
 
 CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
