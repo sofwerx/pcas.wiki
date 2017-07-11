@@ -18,5 +18,5 @@ According to the Moloch Github page..
 
 "Access to Moloch is protected by using HTTPS with digest passwords or by using an authentication providing web server proxy. All PCAPs are stored on the sensors and are only accessed using the Moloch interface or API. Moloch is not meant to replace an IDS but instead work along side them to store and index all the network traffic in standard PCAP format, providing fast access. Moloch is built to be deployed across many systems and can scale to handle tens of gigabits/sec of traffic. PCAP retention is based on available sensor disk space. Meta data retention is based on the Elasticsearch cluster scale. Both can be increased at anytime and are under your complete control."
 
-[Moloch Github](https://github.com/aol/moloch#id30)
+For more information, visit [Moloch Github](https://github.com/aol/moloch#id30)
 
