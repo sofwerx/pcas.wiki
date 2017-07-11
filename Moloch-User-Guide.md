@@ -1,4 +1,4 @@
-## Moloch Wiki Links:
+## Moloch Resources
 
 [Moloch Home](http://molo.ch/)
 
