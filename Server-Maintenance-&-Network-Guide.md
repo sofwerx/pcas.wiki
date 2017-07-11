@@ -1,4 +1,4 @@
-## Docker Cluster
+## Introduction
 
 A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This allows users to quickly install and remove the program as well as neatly use the same hardware for other implementations besides the Moloch service.
 
