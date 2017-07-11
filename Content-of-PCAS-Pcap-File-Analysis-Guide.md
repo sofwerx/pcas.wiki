@@ -50,7 +50,11 @@ with the ECE flag set (added to header by RFC 3168).
     
 **FIN** – No more data from sender (Seen after a connection is closed)
 
+
 ### TLS/SSL Handshake Diagram
+
+The SSL or TLS handshake enables the SSL or TLS client and server to establish the secret keys with which they communicate.
+
 ![Imgur](http://i.imgur.com/6QrlpsL.jpg)
 ### SSH Handshake Diagram
 ![Imgur](http://i.imgur.com/LyQWyfV.png)
@@ -66,7 +70,9 @@ Having a good network baseline is critical for being able to identify out of pla
 3. Caollecting data: There are many tools that can help in collecting data for a baseline report. Generally speaking the network baseline report should contain network utilization, traffic componets, top protocols talkers, top host talkers, conversation staticits, address statistics, packetsizes, average packet length, and key server
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
+
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
+
 Attacker MAC: 54:52:55:53:54:1f
 Here we see the attacker is broadcasting falsified ARP messeges over the network.
 
@@ -76,23 +82,31 @@ Here we see the attacker is broadcasting falsified ARP messeges over the network
 * Mapping a Network: There are many different tools and methods for mapping a network. I will focus on the methods of mapping instead of tools because there are many tools that can do this. The tcp-syn scan takes advantage of the handshake in tcp protocols.   
 
 * First the attacker computer sends a SYN packet to the target computer. If the computer replies with a SYN_ACK that means that the port is open. If the computer sends a RST packet that means that the port is closed. This could mean that there is no programing listening on that port or the firewall is blocking our connection.
+
 ![Imgur](http://i.imgur.com/OAjYLcq.png?1) 
 
 * Second there is UDP port scanning because of how the UDP protcol is designed we won't get a response back. However, if there is a program listening there are ways that you could get the program running to send back data.
+
 ![Imgur](http://i.imgur.com/WhwjAHW.png?1) 
 
 * Third there is the Christmas port scan. This scan will scan every port UDP and TCP on a target. These are just the well know kinds of network mapping. It is possible to create custom scans by putting together different kinds of TCP flags to send.(Add .pcap photo and explaination)
+
 ![Imgur](http://i.imgur.com/mQ6PMFb.png?1)
  
 * A TCP-Null scan is where no flags are set in the packet and it is sent at the target's port. If the port is open some data should get sent back to the attacker. If the port is not open the target replies with RST-ACK closing the connection.
+
 ![Imgur](http://i.imgur.com/LlGODiG.png?1)
 
 * Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.(Add .pcap photo and explaination)
+
 ![Imgur](http://i.imgur.com/41QjmsX.png?1)
+
 A SYN flood is shown here
 
 * Brute Forcing: Brute forcing is the act of guessing someone’s login information until they give up, succeed, or are caught. This attack can be used on just about anything that requires you to log in from a website to a server. The amount of login information an attacker guesses depends on the software their using and what they are trying to log in to. Most modern webpages won’t let you login more than a couple times under a certain amount of time. Servers can usually limit the amount of times you login consecutively. (Add .pcap photo and explaination)
+
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
+
 Someone brute forcing SSH, most likely guessing passwords  
 
 ## Introduction to Malware
