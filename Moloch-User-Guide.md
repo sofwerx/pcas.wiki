@@ -1,4 +1,4 @@
-## Resources
+## Moloch Resources
 
 [Moloch Home](http://molo.ch/)
 
