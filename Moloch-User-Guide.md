@@ -6,6 +6,8 @@
 
 [Moloch Wiki](https://github.com/aol/moloch/wiki)
 
+[Moloch Installation: Video Tutorial](https://www.youtube.com/watch?v=3tngQttG_mw)
+
 ## Docker Moloch Installation:
 Please visit [General Docker Install and Syntax](https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax)
 
