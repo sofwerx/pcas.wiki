@@ -14,6 +14,7 @@ We will be using three nodes for this cluster. One server will have a tap attach
 
 All docker containers will be managed through either Puppet or Openshift.
 
+
 ## Network Diagram
 
 ![NetworkDiagram](http://i.imgur.com/IDcotny.png)
