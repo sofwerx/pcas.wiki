@@ -1,13 +1,15 @@
-## Introduction
+# Introduction
 
 A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This allows users to quickly install and remove the program as well as neatly use the same hardware for other implementations besides the Moloch service.
 
 ## Cluster Networking
+
 The Moloch docker container takes in packets from a tap connected to a server. The packets are stored using Elasticsearch, also located on the same server which is connected to the jbod, a large collection of terabyte hard drives. While Moloch is running, it will launch a web UI which is secured by a strong username and password as well as two-factor authentication.
 
 The web UI is accessible through the public domain. This is achieved through a nginx reverse proxy in a docker container located on our gateway server. Iptables (a user-space application program that allows a system administrator to configure the tables provided by the Linux kernel firewall (implemented as different Netfilter modules) and the chains and rules it stores) on the server that contains the Moloch docker container must be disabled in order to have a connection to the web UI.
 
 ## Cluster Setup
+
 We will be using three nodes for this cluster. One server will have a tap attached to it and will be used for packet capture and will have Moloch installed onto a docker container. Another server will have Elasticsearch installed on it for storage of pcap files. The third server will have nginx running on a docker container to reverse proxy connections into the Moloch web GUI located on the capture server.
 
 All docker containers will be managed through either Puppet or Openshift.
