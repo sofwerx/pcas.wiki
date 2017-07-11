@@ -9,7 +9,8 @@
 ## Docker Moloch Installation:
 Please visit [General Docker Install and Syntax](https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax)
 
-## Standard Moloch Installation Guide (If not wanting to use the Moloch docker container) for Ubuntu 16.04:
+## Standard Moloch Installation Guide for Ubuntu 16.04:
+*_If not wanting to use the Moloch docker container_
 
 1. `sudo apt-get install zip`
 
