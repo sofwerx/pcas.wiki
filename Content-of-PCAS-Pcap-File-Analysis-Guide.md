@@ -1,42 +1,43 @@
-# PCAS Project Pcap File Analysis Guide
+# PCAS Project Pcap (packet capture) File Analysis Guide
 
 
-# Introduction
-Pcap file analysis plays a key role in monitoring a network for potential threats or for looking for ways to make your network more secure. In pcap file analysis we capture some network traffic off the network and look at it with some software. In this project, we are experimenting with a couple open source however, for single capture sessions Wireshark is a popular option.
+## Introduction
+Pcap file analysis plays a key role in monitoring a network for potential threats and identifying methods to increase the security of a network. In pcap file analysis, packets are captured from the network and analyzed with various software tools. In this project, multiple open source tools are used. However, for single capture sessions, Wireshark is a popular option.
 
-# Common Protocols
-Before we look at examples of malicious traffic let’s look at a couple of networking protocols that you need to be familiar with. In modern computer networking, we have two kinds of protocols Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for a reliable message delivery for protocols that need to transmit time sensitive traffic to another host. UDP on the other hand just sends packets. This means that packets can be sent quicker but, you run the risk of some packets being lost. In that case the sending computer would retransmit.
+## Common Protocols
+In modern computer networking, two common protocols are often used to transfer data; Transmission Control Protocol (TCP) and User Datagram Protocol (UDP). TCP allows for reliable message delivery, transmitting time sensitive traffic to another host. UDP simply sends packets. This means that packets can be sent faster but some packets may be lost, in which case the sending computer would need to retransmit the lost packets.
 	
-•	File Transfer Protocol (FTP): FTP runs on port 20 and 21. Like the name implies we use this protocol to transfer files from client to server or vice versa. However, we don’t use it anymore because it is not secure protocol. Everything in FTP is sent clear text and can be sniffed off the network. It is recommended to use SFTP instead.
+* File Transfer Protocol (FTP): FTP runs on port 20 and 21 and is used to transfer files from client to server or vice versa. However, it is rarely used because it is not secure. FTP transmits in clear text and can be captured off the network by unauthorized users. It is recommended to use SFTP instead.
 
-•	Telnet: Telnet runs on port 23 and it allows for remote administration of networking devices like routers and switches. However, like FTP we do not use it anymore because it sends everything clear text. In this case, you could grab the credentials that a network uses to login into the switch and an attacker could login in. It is recommended to use its secure alternative SSH.
+* Telnet: Telnet runs on port 23 and it allows for remote administration of networking devices like routers and switches. However, Telnet also transmit in clear text. Unauthorized users can capture login credentials to gain access to the network. It is recommended to use its secure alternative, Secure Socket Host (SSH).
 
-•	Secure Socket Host (SSH): SSH runs on port 22 and it an encryption protocol that allows for secure remote administration of networking devices. This protocol was a step forward because it provides confidentiality by encryption and integrity by using hashing techniques.
+* Secure Socket Host (SSH): SSH runs on port 22 and uses encryption which allows for secure remote administration of networking devices. This protocol provides confidentiality by encryption and integrity by using hashing techniques.
 
-•	Secure Copy Protocol (SCP):  SCP runs on port 22 and it allows for file transfer between hosts across a network. It uses the same mechanisms that SSH uses so, when the data is transferred confidentiality and integrity are ensured.
+* Secure Copy Protocol (SCP):  SCP runs on port 22 and it allows for file transfer between hosts across a network. It uses the same mechanisms that SSH uses, which ensures confidentiality and integrity.
 
-•	Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart FTP. However, its uses SSH mechanisms to encrypt its connection and provide better integrity to the data.
+* Secure File Transfer Protocol (SFTP): SFTP runs on port 22 and operates like its unsecure counterpart, FTP. However, it uses SSH mechanisms to encrypt its connection and provide better data integrity.
 
-•	Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and it is the protocol responsible for transferring mail between servers. Other mail protocols like POP3 is used to download email from those servers. SMTP by default does not provide any encryption and thus your emails are vulnerable. A common way to fix this is to run SMTP with some type of encryption like SSL or TLS.
+* Simple Mail Transfer Protocol (SMTP): SMTP runs on port 25 and is responsible for transferring mail between servers. Other mail protocols like POP3 are used to download email from those servers. SMTP by default does not provide encryption and thus emails are vulnerable to attackers. A common fix is to run SMTP with some type of encryption, such as SSL (Secure Sockets Layer) or TLS (Transport Layer Security), which are cryptographic protocols that provide communications security over a computer network..
 
-•	Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into ip addresses. For example, you are trying to connect Google through your browser. Computers don’t understand words and this is where DNS comes it. It takes the hostname in the url and queries a server asking it for the ip address.
+* Domain Name Resolution Service (DNS): DNS runs on port 53 and translates host names into IP addresses. For example, attempting to reach Google.com using a browser. DNS takes the hostname in the url and queries a server, which matches it with an IP address.
 
-•	Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet, and other information. DHCP can be turned off and then you would have to manually input a networking configuration.
+* Dynamic Host Configuration Protocol (DHCP): DHCP runs on port 67 and provides a requesting host with a networking configuration. On modern networks, most of the time it is an IP address, gateway address, subnet and other connection information. DHCP can be turned off which requires the user to manually input a networking configuration.
 
-•	Hyper Text Transfer Protocol (HTTP): HTTP runs on port 80 and is used to transfer webpages over the internet. By default, http is not encrypted and all webpages you visit can see seen if someone is looking. This is a pain when trying to send sensitive information across the internet. However, this is solved by using an encryption protocol with HTTP. We call this Hyper Text Transfer Protocol Secure or HTTPS for short. HTTPS operates on port 443 and uses TLS or SSL commonly for encryption.
+* Hyper Text Transfer Protocol (HTTP): HTTP runs on port 80 and is used to transfer webpages over the internet. By default, HTTP is not encrypted, which means web traffic can be monitored openly. However, Hyper Text Transfer Protocol Secure (HTTPS) operates on port 443 and commonly uses TLS or SSL for encryption.
 
-•	 Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices like, routers and switches. SNMP agents on the network devices send errors and other information back to a server running SNMP management software. The first two versions of SNMP v1 and v2 had security flaws. Both versions should not be used on any network. SNMPv3 however, is much better using encryption to keep the data send back to the SNMP server confidential. It also uses authentication to verify the sender of the data.
+* Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices such as routers and switches. SNMP agents on the network devices transmit errors and other information back to a server running SNMP management software. The SNMP v1 and v2 had security flaws, so neither version should be used on any network. SNMP v3 however, uses encryption to keep the data secure. It also uses authentication to verify the sender of the data.
 
-Quick Reference Port Table (Doesn't show up neatly, will need to figure out another way to import it.)
+## Quick Reference Port Table
 
-# Protocol Handshakes
-Here are common protocol handshakes and TCP flags that you will need to be familiar with when working with pcap files.
+### Protocol Handshakes
+Below are common protocol handshakes and TCP flags that should be understood before working with pcap files.
+
 * TCP Flags
 
 CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
 with the ECE flag set (added to header by RFC 3168).
     
-ECE (ECN-Echo) – indicate that the TCP peer is ECN capable during 3-way handshake (added to header by RFC 3168).
+ECE (ECN-Echo) – Indicates that the TCP peer is ECN (Explicit Congestion Notification) capable during 3-way handshake (added to header by RFC 3168).
     
 URG – indicates that the URGent pointer field is significant
     
