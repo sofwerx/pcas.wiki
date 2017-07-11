@@ -37,7 +37,9 @@ Having a good network baseline is critical for being able to identify out of pla
 
 1. Planning: Determine what should be and not on your network.  Make sure that there is diagram outlining your network and any special properties that a device might have like, a switch having prioprity bandwidth.
 
-2. Divide: If your network is large enough taking a entire baseline of it would be challenging. It is reccomended to divide your into several parts and only base line your core services. This might include central switches, proxies, emal servers, and network security devices.
+2. Divide: If your network is large enough taking a entire baseline of it would be challenging. It is reccomended to divide your into several parts and only baseline your core services. This might include central switches, proxies, emal servers, and network security devices.
+
+3. Caollecting data: There are many tools that can help in collecting data for a baseline report. Generally speaking the network baseline report should contain network utilization, traffic componets, top protocols talkers, top host talkers, conversation staticits, address statistics, packetsizes, average packet length, and key server
 # Network Attacks
  ARP Spoofing: The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC address being linked with a legitimate computer ip address. Once this is done a couple things can happen depending on the goal of the attacker.
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
