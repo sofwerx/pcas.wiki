@@ -17,9 +17,9 @@ All docker containers will be managed through either Puppet or Openshift.
 
 ## Network Diagram
 
-![NetworkDiagram](http://i.imgur.com/IDcotny.png)
-
 This diagram shows the three primary networks in the area as well as a computer with a static IP on the WAN (Wide Area Network). For testing purposes, we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up malicious traffic across networks, we have made server6.com the control center for this virus.
+
+![NetworkDiagram](http://i.imgur.com/IDcotny.png)
 
 ## NGINX Docker Container
 
