@@ -27,37 +27,35 @@ In modern computer networking, two common protocols are often used to transfer d
 
 * Simple Network Management Protocol (SMNP): SNMP runs on ports 161 and 162. It is used to manage network devices such as routers and switches. SNMP agents on the network devices transmit errors and other information back to a server running SNMP management software. The SNMP v1 and v2 had security flaws, so neither version should be used on any network. SNMP v3 however, uses encryption to keep the data secure. It also uses authentication to verify the sender of the data.
 
-## Quick Reference Port Table
+## Quick Reference Protocol Handshakes
 
-### Protocol Handshakes
 Below are common protocol handshakes and TCP flags that should be understood before working with pcap files.
 
-* TCP Flags
+### TCP Flags
 
-CWR – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
+**CWR** – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
 with the ECE flag set (added to header by RFC 3168).
     
-ECE (ECN-Echo) – Indicates that the TCP peer is ECN (Explicit Congestion Notification) capable during 3-way handshake (added to header by RFC 3168).
+**ECE** (ECN-Echo) – Indicates that the TCP peer is ECN (Explicit Congestion Notification) capable during 3-way handshake (added to header by RFC 3168).
     
-URG – indicates that the URGent pointer field is significant
+**URG** – indicates that the URGent pointer field is significant
     
-ACK – indicates that the ACKnowledgment field is significant (Sometimes abbreviated by tcpdump as ".")
+**ACK** – indicates that the ACKnowledgment field is significant (Sometimes abbreviated by tcpdump as ".")
     
-PSH – Push function
+**PSH** – Push function
     
-RST – Reset the connection (Seen on rejected connections)
+**RST** – Reset the connection (Seen on rejected connections)
     
-SYN – Synchronize sequence numbers (Seen on new connections)
+**SYN** – Synchronize sequence numbers (Seen on new connections)
     
-FIN – No more data from sender (Seen after a connection is closed)
+**FIN** – No more data from sender (Seen after a connection is closed)
 
-* TLS/SSL Handshake Diagram
+### TLS/SSL Handshake Diagram
 ![Imgur](http://i.imgur.com/6QrlpsL.jpg)
-
-* SSH Handshake Diagram
+### SSH Handshake Diagram
 ![Imgur](http://i.imgur.com/LyQWyfV.png)
 
-# Taking a Baseline   
+## Network Baseline   
 
 Having a good network baseline is critical for being able to identify out of place traffic on your network. There are many tools to help get a good baseline of your network. Here I will outline a general methodogly that can be applied to help you plan a good network baseline.
 
@@ -73,23 +71,23 @@ Attacker MAC: 54:52:55:53:54:1f
 Here we see the attacker is broadcasting falsified ARP messeges over the network.
 
   
-•	Man-in-the-Middle: In a normal network connection the host is communicating directly with a server. However, in a man in the middle attack the attacker will try to get in between you and the server. This attack can be used to intercept authentication credentails, ssl certifications, and more.   
+* Man-in-the-Middle: In a normal network connection the host is communicating directly with a server. However, in a man in the middle attack the attacker will try to get in between you and the server. This attack can be used to intercept authentication credentails, ssl certifications, and more.   
 
-•	Mapping a Network: There are many different tools and methods for mapping a network. I will focus on the methods of mapping instead of tools because there are many tools that can do this. The tcp-syn scan takes advantage of the handshake in tcp protocols.   
+* Mapping a Network: There are many different tools and methods for mapping a network. I will focus on the methods of mapping instead of tools because there are many tools that can do this. The tcp-syn scan takes advantage of the handshake in tcp protocols.   
 
-*First the attacker computer sends a SYN packet to the target computer. If the computer replies with a SYN_ACK that means that the port is open. If the computer sends a RST packet that means that the port is closed. This could mean that there is no programing listening on that port or the firewall is blocking our connection.
+* First the attacker computer sends a SYN packet to the target computer. If the computer replies with a SYN_ACK that means that the port is open. If the computer sends a RST packet that means that the port is closed. This could mean that there is no programing listening on that port or the firewall is blocking our connection.
 ![Imgur](http://i.imgur.com/OAjYLcq.png?1) 
 
-*Second there is UDP port scanning because of how the UDP protcol is designed we won't get a response back. However, if there is a program listening there are ways that you could get the program running to send back data.
+* Second there is UDP port scanning because of how the UDP protcol is designed we won't get a response back. However, if there is a program listening there are ways that you could get the program running to send back data.
 ![Imgur](http://i.imgur.com/WhwjAHW.png?1) 
 
-*Third there is the Christmas port scan. This scan will scan every port UDP and TCP on a target. These are just the well know kinds of network mapping. It is possible to create custom scans by putting together different kinds of TCP flags to send.(Add .pcap photo and explaination)
+* Third there is the Christmas port scan. This scan will scan every port UDP and TCP on a target. These are just the well know kinds of network mapping. It is possible to create custom scans by putting together different kinds of TCP flags to send.(Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/mQ6PMFb.png?1)
  
 * A TCP-Null scan is where no flags are set in the packet and it is sent at the target's port. If the port is open some data should get sent back to the attacker. If the port is not open the target replies with RST-ACK closing the connection.
 ![Imgur](http://i.imgur.com/LlGODiG.png?1)
 
-*Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.(Add .pcap photo and explaination)
+* Denial-of-Service attack (DoS): The attacker tries to deny access to a service by legitimate users. This is usually done by overwhelming the victim by consuming system resources. The target system does respond however; it doesn’t have enough resources to deal with legitimate request. There is also a Distrubitted-Denial-of-Service attack where it is multiple attacker computers to one or two targets. These attacka are easy to mitigate however, when they become succesfull have a large impact.(Add .pcap photo and explaination)
 ![Imgur](http://i.imgur.com/41QjmsX.png?1)
 A SYN flood is shown here
 
@@ -97,11 +95,11 @@ A SYN flood is shown here
 ![Imgur](http://i.imgur.com/GkivipB.png?1)
 Someone brute forcing SSH, most likely guessing passwords  
 
-# Introduction to Malware
+## Introduction to Malware
 
 Malware operates just like any other computer program however, it has no benefit and is malicious. Since, all malware operates like a program it is difficult to identify if malware is on your network alone just by looking through a pcap file. Other security solutions should be used in conjunction NIDS, NIPS, and host antivirus solutions.  
 
-# Malware in Pcap Files
+### Malware in Pcap Files
 
 Analyzing a pcap file for malware is an interesting task. There is no definetive method for finding malware however, there are a couple ways to narrow the search.
 
@@ -109,7 +107,7 @@ Analyzing a pcap file for malware is an interesting task. There is no definetive
 
 * Old Protocols: Modern networks usaully will not be running unsecure and outdated protocols. For example, if there is a remote computer Telnetting into a computer on your network it might be something to take a look at.  
 
-# Examples of Malware
+### Examples of Malware
 
 * Ransomware: The goal of most ransomeware is to hold the victims computer for money. Modern versions of ransomware encrypt your files or master boot record and demand a payment to get your files back. Since, the goal for the attackers is money ransomeware will try to spread. To show this below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
  
