@@ -23,6 +23,8 @@ The diagram below shows the three primary networks in the area as well as a comp
 
 ## NGINX Docker Container
 
+The NGINX docker container will be used as a reverse proxy to allow users with access see the Moloch web UI from anywhere in the world. 
+
 Installation: (use sudo if not root)
 
 1. docker pull linuxserver/letsencrypt
