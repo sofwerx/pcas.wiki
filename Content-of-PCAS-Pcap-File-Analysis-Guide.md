@@ -129,11 +129,7 @@ There is no definitive method for finding malware while analyzing a pcap file. H
 
 ### Examples of Malware
 
-* Ransomware: The goal of most ransomeware is to lock down the victims computer until a ransom, usually in bitcoins, is paid. Modern versions of ransomware encrypt your files or master boot record. Since the goal for the attackers is money ransomeware will try to spread within a network. Below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network.
- 
-Target IP:192.168.116.138  
-
-Attacker IP: 192.168.116.149  
+* Ransomware: The goal of most ransomeware is to lock down the victims computer until a ransom, usually in bitcoins, is paid. Modern versions of ransomware encrypt your files or master boot record. Since the goal for the attackers is money ransomeware will try to spread within a network. Below is a breakdown of the Wannacry ransomeware and how it spreads throughout a network. 
 
 1. The infected host checks another host to see if SMB (Server Message Block) is open. If it is, the ransomware procceds.(Malwarebytes, 2017)
 2. Wannacry then checks the target's architecture and SMB version.(Malwarebytes, 2017)
@@ -141,3 +137,5 @@ Attacker IP: 192.168.116.149
 4. It is successful the newly infected host attempts to find another host to infect on the network.
 
 ![Imgur](http://i.imgur.com/sxLKyUm.png?1)
+_Target IP:192.168.116.138_
+_Attacker IP: 192.168.116.149_ 
