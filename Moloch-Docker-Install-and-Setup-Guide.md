@@ -1,5 +1,4 @@
-Prerequisites: Docker https://docs.docker.com/engine/installation/
-
+Prerequisites: See https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax for Docker installation
 
 The following steps will help setup a working Moloch Docker Container:
 1. docker pull asaporito/moloch
