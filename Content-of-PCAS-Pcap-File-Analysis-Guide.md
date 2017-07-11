@@ -35,22 +35,22 @@ Below are common protocol handshakes and TCP flags that should be understood bef
 
 ### TCP Flags
 
-**CWR** – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
+* **CWR** – Congestion Window Reduced (CWR) flag is set by the sending host to indicate that it received a TCP segment      
 with the ECE flag set (added to header by RFC 3168).
     
-**ECE** (ECN-Echo) – Indicates that the TCP peer is ECN (Explicit Congestion Notification) capable during 3-way handshake (added to header by RFC 3168).
+* **ECE** (ECN-Echo) – Indicates that the TCP peer is ECN (Explicit Congestion Notification) capable during 3-way handshake (added to header by RFC 3168).
     
-**URG** – Indicates that the URGent pointer field is significant
+* **URG** – Indicates that the URGent pointer field is significant
     
-**ACK** – Indicates that the ACKnowledgment field is significant (Sometimes abbreviated by tcpdump as ".")
+* **ACK** – Indicates that the ACKnowledgment field is significant (Sometimes abbreviated by tcpdump as ".")
     
-**PSH** – Push function
+* **PSH** – Push function
     
-**RST** – Reset the connection (Seen on rejected connections)
+* **RST** – Reset the connection (Seen on rejected connections)
     
-**SYN** – Synchronize sequence numbers (Seen on new connections)
+* **SYN** – Synchronize sequence numbers (Seen on new connections)
     
-**FIN** – No more data from sender (Seen after a connection is closed)
+* **FIN** – No more data from sender (Seen after a connection is closed)
 
 
 ### TLS/SSL Handshake Diagram
@@ -58,7 +58,13 @@ with the ECE flag set (added to header by RFC 3168).
 The SSL or TLS handshake enables the SSL or TLS client and server to establish the secret keys with which they communicate.
 
 ![Imgur](http://i.imgur.com/6QrlpsL.jpg)
+
 ### SSH Handshake Diagram
+
+A cryptographic handshake is made so that the client can verify that it is communicating with the correct server.
+The transport layer of the connection between the client and remote host is encrypted using a symmetric cipher.
+The client authenticates itself to the server. The remote client interacts with the remote host over the encrypted connection.
+
 ![Imgur](http://i.imgur.com/LyQWyfV.png)
 
 ## Network Baseline   
@@ -71,17 +77,17 @@ Network baselining involves measuring the performance of a network during real-t
 
 **3. Collecting data:** There are many tools that can help in collecting data for a baseline report. Generally, the network baseline report should contain network utilization, traffic components, top protocol talkers, top host talkers, conversation statistics, address statistics, packet sizes, average packet length, and key server.
 
-# Network Attacks
+## Network Attacks
 
 * **Man-in-the-Middle:** In a normal network connection, the host is communicating directly with a server. However, attackers using a man-in-the-middle attack will try to get in between you and the server. This attack can be used to intercept authentication credentials, SSL certifications, and more.   
 
 * **Mapping a Network:** There are many different tools and methods for mapping a network. Many tools can be used for mapping; here we will focus on the methods used rather than a specific tool. The TCP-SYN scan takes advantage of the handshake in TCP protocols.
 
-**ARP (Address Resolution Protocol) Spoofing:** The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC (media access control) address being linked with a legitimate computers IP address. Once this is done, a couple things can happen depending on the goal of the attacker.
+* **ARP (Address Resolution Protocol) Spoofing:** The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC (media access control) address being linked with a legitimate computers IP address. Once this is done, a couple things can happen depending on the goal of the attacker.
 
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
 
-Attacker MAC: 54:52:55:53:54:1f
+_Attacker MAC: 54:52:55:53:54:1f_  
 _Here we see the attacker is broadcasting falsified ARP messeges over the network_   
 
 1. The attacking computer sends a SYN packet to the target computer. If the target computer replies with a SYN_ACK, that means that the port is open. If the target computer replies a RST packet, that means that the port is closed. This could mean that there is no programming listening on that port or the firewall is blocking our connection.
