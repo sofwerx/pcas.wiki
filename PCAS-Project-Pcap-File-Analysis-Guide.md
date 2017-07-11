@@ -1,6 +1,3 @@
-# PCAS Project Pcap (packet capture) File Analysis Guide
-
-
 ## Introduction
 Pcap file analysis plays a key role in monitoring a network for potential threats and identifying methods to increase the security of a network. In pcap file analysis, packets are captured from the network and analyzed with various software tools. In this project, multiple open source tools are used. However, for single capture sessions, Wireshark is a popular option.
 
