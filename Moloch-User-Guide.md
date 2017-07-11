@@ -60,7 +60,7 @@ Please visit [General Docker Install and Syntax](https://github.com/sofwerx/pcas
 
 24. `sudo systemctl status molochviewer.service` (make sure it is active and running)
 
-25. Visit in browser http://(Your IP Address noted in step 11):8005 (Enter credentials you created from step 20)
+25. In a browser visit `http://(Your IP Address from step 11):8005` (Enter credentials you created from step 20)
 
 ## Common bugs that may need to be addressed:
 
