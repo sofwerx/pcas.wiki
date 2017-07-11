@@ -82,13 +82,13 @@ Network baselining involves measuring the performance of a network during real-t
 
 * **Man-in-the-Middle:** In a normal network connection, the host is communicating directly with a server. However, attackers using a man-in-the-middle attack will try to get in between you and the server. This attack can be used to intercept authentication credentials, SSL certifications, and more.   
 
-* **Mapping a Network:** There are many different tools and methods for mapping a network. Many tools can be used for mapping; here we will focus on the methods used rather than a specific tool. The TCP-SYN scan takes advantage of the handshake in TCP protocols.
-
 * **ARP (Address Resolution Protocol) Spoofing:** The attacker sends falsified ARP messages over a network at a high rate. Over time this results in the attackers MAC (media access control) address being linked with a legitimate computers IP address. Once this is done, a couple things can happen depending on the goal of the attacker.
 
 ![Imgur](http://i.imgur.com/8q4NIfM.png?1)
 
 _Attacker MAC: 54:52:55:53:54:1f. Here we see the attacker is broadcasting falsified ARP messeges over the network_   
+
+* **Mapping a Network:** There are many different tools and methods for mapping a network. Many tools can be used for mapping; here we will focus on the methods used rather than a specific tool. The TCP-SYN scan takes advantage of the handshake in TCP protocols.
 
 1. The attacking computer sends a SYN packet to the target computer. If the target computer replies with a SYN_ACK, that means that the port is open. If the target computer replies a RST packet, that means that the port is closed. This could mean that there is no programming listening on that port or the firewall is blocking our connection.
 
