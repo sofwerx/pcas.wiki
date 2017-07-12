@@ -29,7 +29,7 @@ Installation: (use sudo if not root)
 
 1. `docker pull linuxserver/letsencrypt`
 
-2. `docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencryp`t
+2. `docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencrypt`
 
 3. `docker stop proxy`
 
