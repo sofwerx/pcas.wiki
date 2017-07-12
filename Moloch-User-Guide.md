@@ -106,3 +106,9 @@ Moloch allows PCAP files to be viewed and analyzed with different interfaces. Fo
 Moloch also offers a connections view, which shows the relationship between each IP address, down to an internal network level. With this feature, hosts which are making the same type of connection to a known malicious host can be easily identified.
 
 ![Moloch connections](https://hydrasky.com/wp-content/uploads/2017/01/1-9.png)
+
+**SPI (Serial Peripheral Interface) View**
+
+Moloch allows you to filter by type of network traffic and by specific properties, such as “http” and “URL”, respectively.  In the example below, the filter is set to http traffic by the user agent.
+
+![Moloch SPI View](https://qbox.io/img/blog/SPI_VIEW_User_Agent.png)
