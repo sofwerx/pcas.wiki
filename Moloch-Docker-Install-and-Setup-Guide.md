@@ -1,5 +1,8 @@
 Prerequisites: See https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax for Docker installation
 
+Configure your network: Place your network in Promiscuous mode 
+Run the following commands: ethtool -K INTERFACE rx off tx off gs off gso off and ethtool -G INTERFACE rx 4096 tx 4096 (change the interface in the command to the one you will be monitoring) 
+
 The following steps will help setup a working Moloch Docker Container:
 
 1. `docker pull asaporito/moloch`
