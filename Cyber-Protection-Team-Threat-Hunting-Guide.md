@@ -55,11 +55,11 @@ Once the attack has been remediated, it is imperative that network defenses are 
  10.	Hone in security skills
 
 ## **References**
-   * APACHE SPOT
+   * Apache Spot
        * [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        * [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
        * [Apache Spot Technical Overview](https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
-   * HUNTING INSIDERS, HACKTIVISTS, APTs, AND THE UNDEFINED 
+   * Hunting Insiders, Hacktivists, APTs, and the undefined 
        * Hacktivists
            * [Profiling the Hacker](https://www.sans.org/reading-room/whitepapers/hackers/profiling-hackers-33864)
            * [Tracking Down the Hacker](http://theconversation.com/hunting-hackers-an-ethical-hacker-explains-how-to-track-down-the-bad-guys-70927)
