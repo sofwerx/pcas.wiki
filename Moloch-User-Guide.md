@@ -85,3 +85,12 @@ Set ring buf size, see max with `ethool -g eth0`
 Turn off feature, see available features with `ethtool -k eth0`
 
 `ethtool -K eth0 rx off tx off gs off tso off gso off`
+
+## Using Moloch
+
+Moloch allows PCAP files to be viewed and analyzed with different interfaces. For example, Moloch can link IP addresses to physical locations and display these locations on a map. The darker regions indicate a higher concentration of IP addresses.
+
+![Moloch map](https://qbox.io/img/blog/map_view_final.png)
+
+Moloch also offers a connections view, which shows the relationship between each IP address, down to an internal network level. With this feature, hosts which are making the same type of connection to a known malicious host can be easily identified.
+
