@@ -1,37 +1,45 @@
 ## **What is Cyber Security Threat Hunting?**
-Cyber Threat Hunting in its simplest terms, is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
+
+Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
 ## **When should you hunt?**
-Hunting is a manual network defense technique that should be used on a threat, only when current network security tools fail to stop the threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs), Organized Crime, and Hacktivists.
+
+Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs), organized crime, and hacktivism.
 
 ## **Determine the good and the bad in your network**
-Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic looks like when it that passes through. Do you really know your network? Some key questions to test the knowledge of your network are below:
+
+Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic as it passes through the network. Some key questions to test the knowledge of your network are:
+
 1.	How many devices do you have on your agency and enterprise networks?
 	Can you name them with IP address, basic function and applications running?
 	How many devices connect via wireless access points?
 	What do you do when you discover an unknown connection or app running?
 	Who reports when operational systems go down? How? To whom?
+
 2.	Do you have an accurate network diagram showing all infrastructure connectivity?
 	What systems/functions are permitted to communicate with other systems?
 	Where is your policy? Do you train employees to follow policies and procedures?
 	Is your policy enforced? How?
 	How do you authorize and manage exceptions to policy?
+
 3.	How do know when someone (or something) gains unauthorized access to data?
 	What data is most sensitive and how is it protected?
 	How do you manage identities and provision access across disparate networks?
 	Who is looking at the logs, monitoring traffic and managing security alarms?
-	What processes/procedures explain how to declare that a security incident has occurred and needs investigation? Who owns these functions (name a person)? 
+	What processes/procedures explain how to declare that a security incident has occurred and needs investigation?  
+       Who owns these functions (name a person)? 
 	Can you account for 100 percent of the network traffic? If not, how do you resolve the traffic not accounted for? 
-It is crucial to know all the ins and outs of your network. Knowing what’s normal will allow you to easily spot the abnormalities.
+        Knowing what’s normal will allow you to easily spot the abnormalities.
 
 ## **Streamline the hunt using the Cyber Threat Hunting Loop**
-The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical, and creates a security environment with continuous improvement.
+
+The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical and creates a security environment with continuous improvement.
 
 * **HYPOTHESIZE** -
 Start the hunt by generating a hypothesis about where certain activity may be located within your environment. For advanced levels, it may be useful to automate hypotheses by generating risk algorithms based on Kill Chain behavioral analytics.
 
 * **INVESTIGATE** -
-Once a hypotheses are formed, they need to be investigated using various tools and technique, specifically Linked Data Analysis and visualizations. Tools that are effective will leverage raw and linked data analysis techniques to discover where threats lie in the network.
+Once a hypothesis is formed, they need to be investigated using various tools and techniques, specifically Linked Data Analysis and visualizations. Tools that are effective will leverage raw and linked data analysis techniques to discover where threats lie in the network.
 
 * **DISCOVER** -
 Activities that remain unexplained are investigated further in order to discover the APTs origin and used techniques. Consultation with experts on the various systems involved may be needed.
@@ -40,9 +48,10 @@ Activities that remain unexplained are investigated further in order to discover
 After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are: Remove the malware and restore all altered/removed files to original state, update configurations, permissions, and software versions for prevention, and apply security patches to prevent similar attacks.
 
 * **IMPROVE** -
-Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. Some examples may include, new or updated firewall rules, IPS rules, and alerts in your SIEM system, improved incident response procedures, updates to infrastructure, application, or security architecture, etc.
+Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. Some examples may include new or updated firewall rules, IPS rules and alerts in your SIEM system, improved incident response procedures, updates to infrastructure, application, or security architecture, etc.
 
 ## **Ten effective tips for Threat Hunting**
+
  1.	Know your environment 
  2.	Think like an attacker
  3.	OODA Mindset
@@ -55,6 +64,7 @@ Once the attack has been remediated, it is imperative that network defenses are 
  10.	Hone in security skills
 
 ## **References**
+
    * Apache Spot
        * [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
        * [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
