@@ -6,6 +6,8 @@
 
 [Moloch Wiki](https://github.com/aol/moloch/wiki)
 
+[Moloch Install w/pictures](https://hydrasky.com/network-security/how-to-install-moloch/)
+
 [Moloch Installation: Video Tutorial](https://www.youtube.com/watch?v=3tngQttG_mw)
 
 ## Docker Moloch Installation:
