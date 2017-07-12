@@ -27,15 +27,15 @@ The NGINX docker container will be used as a reverse proxy to allow users with a
 
 Installation: (use sudo if not root)
 
-1. docker pull linuxserver/letsencrypt
+1. `docker pull linuxserver/letsencrypt`
 
-2. docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencrypt
+2. `docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencryp`t
 
-3. docker stop proxy
+3. `docker stop proxy`
 
-4. cd /var/lib/proxy
+4. `cd /var/lib/proxy`
 
-5. cd site-confs
+5. `cd site-confs`
 
 6. Edit the default file so the block below is present:
 
@@ -61,4 +61,4 @@ Installation: (use sudo if not root)
                   proxy_set_header   X-Forwarded-Host $server_name;
             }
 
-7. docker start proxy
+7. `docker start proxy`
