@@ -1,8 +1,8 @@
-## **What is Cyber Security Threat Hunting?**
+**What is Cyber Security Threat Hunting?**
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
-## **When should you hunt?**
+**When should you hunt?**
 
 Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs), organized crime, and hacktivism.
 
