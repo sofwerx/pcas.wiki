@@ -1,8 +1,8 @@
-![Cyber Hunting](https://dbac8a2e962120c65098-4d6abce208e5e17c2085b466b98c2083.ssl.cf1.rackcdn.com/what-cyber-threat-hunting-pdf-7-w-3416.jpg)
-
 ## **What is Cyber Security Threat Hunting?**
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
+
+![Cyber Hunting](https://dbac8a2e962120c65098-4d6abce208e5e17c2085b466b98c2083.ssl.cf1.rackcdn.com/what-cyber-threat-hunting-pdf-7-w-3416.jpg)
 
 ## **When should you hunt?**
 
@@ -36,6 +36,8 @@ Managing a massive network is not easy, but in order to master the hunt, you mus
 ## **Streamline the hunt using the Cyber Threat Hunting Loop**
 
 The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical and creates a security environment with continuous improvement.
+
+![Hunting Loop](https://26qghe4b17vee13fi2ppyish-wpengine.netdna-ssl.com/media/HuntingLoopBlack-898x1024.png)
 
 * **HYPOTHESIZE** -
 Start the hunt by generating a hypothesis about where certain activity may be located within your environment. For advanced levels, it may be useful to automate hypotheses by generating risk algorithms based on Kill Chain behavioral analytics.
