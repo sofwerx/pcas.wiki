@@ -1,4 +1,4 @@
-![](http://4.bp.blogspot.com/-5Gtd_qgWJqU/VFhomKyNZnI/AAAAAAAADJU/fh6QZ1WBy_A/s1600/moloch-logo.png)
+![](http://molo.ch/moloch_2x2.png)
 # Welcome to the Packet Capture Analysis (PCAS) Wiki!
 
 | **Section** | **Description** |
