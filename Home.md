@@ -1,9 +1,11 @@
+![](http://4.bp.blogspot.com/-5Gtd_qgWJqU/VFhomKyNZnI/AAAAAAAADJU/fh6QZ1WBy_A/s1600/moloch-logo.png)
 # Welcome to the Packet Capture Analysis (PCAS) Wiki!
-![](http://molo.ch/moloch_2x2.png)
 
-* [**Server Maintenance and Network Guide**](https://github.com/sofwerx/pcas/wiki/Server-Maintenance-&-Network-Guide) - Hardware Setup, Software Setup, and Data Flow Diagrams
-* [**PCAS Guide to Packet Capturing**](https://github.com/sofwerx/pcas/wiki/PCAS-Project-Pcap-File-Analysis-Guide) - Using Apache Spot
-* [**Cyber Threat Hunting Guide**](https://github.com/sofwerx/pcas/wiki/Cyber-Protection-Team-Threat-Hunting-Guide) - Beginner Hunting, Hunting w/ Moloch, and Advanced Hunting  
+| **Section** | **Description** |
+| --- | --- |
+| [**Server Maintenance and Network Guide**](https://github.com/sofwerx/pcas/wiki/Server-Maintenance-&-Network-Guide) | Hardware Setup, Software Setup, and Data Flow Diagrams |
+| [**PCAS Guide to Packet Capturing**](https://github.com/sofwerx/pcas/wiki/PCAS-Project-Pcap-File-Analysis-Guide) | Using Apache Spot |
+| [**Cyber Threat Hunting Guide**](https://github.com/sofwerx/pcas/wiki/Cyber-Protection-Team-Threat-Hunting-Guide) | Beginner Hunting, Hunting w/ Moloch, and Advanced Hunting 
 
 ## What is PCAS?  
 
