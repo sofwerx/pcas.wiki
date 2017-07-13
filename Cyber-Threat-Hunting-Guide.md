@@ -1,8 +1,8 @@
+![Cyber Hunting](https://dbac8a2e962120c65098-4d6abce208e5e17c2085b466b98c2083.ssl.cf1.rackcdn.com/what-cyber-threat-hunting-pdf-7-w-3416.jpg)
+
 ## **What is Cyber Security Threat Hunting?**
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
-
-![Cyber Hunting](https://dbac8a2e962120c65098-4d6abce208e5e17c2085b466b98c2083.ssl.cf1.rackcdn.com/what-cyber-threat-hunting-pdf-7-w-3416.jpg)
 
 ## **When should you hunt?**
 
