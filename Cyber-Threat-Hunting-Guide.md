@@ -8,7 +8,7 @@ Hunting is a manual network defense technique that should only be used when curr
 
 ## **Evaluate your network**
 
-Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic as it passes through the network. Some key questions to test the knowledge of your network are:
+Managing a massive network is not easy, but in order to master the hunt you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine abnormal traffic as it passes through the network. Some key questions to test the knowledge of your network are:
 
 1.	How many devices do you have on your agency and enterprise networks?
 	Can you name them with IP address, basic function and applications running?
@@ -54,9 +54,9 @@ Once the attack has been remediated, it is imperative that network defenses are 
 * **RESPOND** -
 After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are: Remove the malware and restore all altered/removed files to original state, update configurations, permissions, and software versions for prevention, and apply security patches to prevent similar attacks.
 
-## What is the Cyber Threat Kill Chain?
+## What is the Cyber Kill Chain?
 
-The Cyber Threat Kill Chain framework is for identification and prevention of cyber intrusions activity. The model identifies what the adversaries must complete in order to achieve their objective. The seven steps of the kill chain enhance visibility into an attack and enrich an analyst’s understanding of an adversary’s tactics, techniques and procedures.
+Developed by Lockheed Martin, the Cyber Kill Chain framework is used to identify and prevent cyber intrusions. The model identifies what the adversaries must complete in order to achieve their objective. The seven steps of the kill chain enhance visibility into an attack and enrich an analyst’s understanding of an adversary’s tactics, techniques and procedures.
 
 <p align="center">
   <img src="https://sqrrl.com/media/Sqrrl-Kill-Chain-Stylized.png" width=650>
