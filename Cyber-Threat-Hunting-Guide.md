@@ -1,4 +1,4 @@
-## **What is Cyber Security Threat Hunting?**
+## **What is Cyber Threat Hunting?**
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
