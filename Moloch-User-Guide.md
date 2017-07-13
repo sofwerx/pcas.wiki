@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://4.bp.blogspot.com/-5Gtd_qgWJqU/VFhomKyNZnI/AAAAAAAADJU/fh6QZ1WBy_A/s1600/moloch-logo.png" width=400>
+</p>
+
 ## Moloch Resources
 
 [Moloch Home](http://molo.ch/)
