@@ -6,7 +6,7 @@ Cyber Threat Hunting is the process of actively and iteratively searching throug
 
 Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. A few examples include Advanced Persistent Threats (APTs), organized crime, and hacktivism.
 
-## **Determine the good and the bad in your network**
+## **Evaluate your network**
 
 Managing a massive network is not easy, but in order to master the hunt, you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine what abnormal traffic as it passes through the network. Some key questions to test the knowledge of your network are:
 
