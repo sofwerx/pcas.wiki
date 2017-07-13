@@ -10,26 +10,28 @@ Hunting is a manual network defense technique that should only be used when curr
 
 Managing a massive network is not easy, but in order to master the hunt you must know your network inside and out. Knowing your network thoroughly allows you to more readily determine abnormal traffic as it passes through the network. Some key questions to test the knowledge of your network are:
 
-1.	How many devices do you have on your agency and enterprise networks?
-	Can you name them with IP address, basic function and applications running?
-	How many devices connect via wireless access points?
-	What do you do when you discover an unknown connection or app running?
-	Who reports when operational systems go down? How? To whom?
+1. How many devices do you have on your agency and enterprise networks?
+   * Can you name them with IP address, basic function and applications running?
+   * How many devices connect via wireless access points?
+   * What do you do when you discover an unknown connection or app running?
+   * Who reports when operational systems go down? How? To whom?
 
-2.	Do you have an accurate network diagram showing all infrastructure connectivity?
-	What systems/functions are permitted to communicate with other systems?
-	Where is your policy? Do you train employees to follow policies and procedures?
-	Is your policy enforced? How?
-	How do you authorize and manage exceptions to policy?
+2. Do you have an accurate network diagram showing all infrastructure connectivity?
+   * What systems/functions are permitted to communicate with other systems?
+   * Where is your policy? Do you train employees to follow policies and procedures?
+   * Is your policy enforced? How?
+   * How do you authorize and manage exceptions to policy?
 
-3.	How do know when someone (or something) gains unauthorized access to data?
-	What data is most sensitive and how is it protected?
-	How do you manage identities and provision access across disparate networks?
-	Who is looking at the logs, monitoring traffic and managing security alarms?
-	What processes/procedures explain how to declare that a security incident has occurred and needs investigation?  
-       Who owns these functions (name a person)? 
-	Can you account for 100 percent of the network traffic? If not, how do you resolve the traffic not accounted for? 
-        Knowing what’s normal will allow you to easily spot the abnormalities.
+3. How do know when someone (or something) gains unauthorized access to data?
+   * What data is most sensitive and how is it protected?
+   * How do you manage identities and provision access across disparate networks?
+   * Who is looking at the logs, monitoring traffic and managing security alarms?
+   * What processes/procedures explain how to declare that a security incident has occurred and needs 
+   investigation?  
+   * Who owns these functions (name a person)? 
+   * Can you account for 100 percent of the network traffic? If not, how do you resolve the traffic not accounted for? 
+    
+**Knowing what’s normal will allow you to easily spot the abnormalities!**
 
 ## **Streamline the hunt using the Cyber Threat Hunting Loop**
 
