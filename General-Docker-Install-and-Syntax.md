@@ -1,6 +1,6 @@
 </p> 
 <p align="center">
-  <img src="https://www.docker.com/sites/default/files/mono_vertical_large.png" width=250>
+  <img src="https://www.docker.com/sites/default/files/mono_vertical_large.png" width=200>
 </p> 
 
 ## What is Docker? 
