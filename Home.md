@@ -1,6 +1,8 @@
-<div><img src="http://4.bp.blogspot.com/-5Gtd_qgWJqU/VFhomKyNZnI/AAAAAAAADJU/fh6QZ1WBy_A/s1600/moloch-logo.png" width="500"></div>
+<div style="text-align:center" markdown="1">
+![Alt Text](http://4.bp.blogspot.com/-5Gtd_qgWJqU/VFhomKyNZnI/AAAAAAAADJU/fh6QZ1WBy_A/s1600/moloch-logo.png "Moloch Owl")
+</div>
 
-# Welcome to the PCAS Project Wiki!
+# Welcome to the Packet Capture Analysis Wiki!
 
 | **Section** | **Description** |
 | --- | --- |
