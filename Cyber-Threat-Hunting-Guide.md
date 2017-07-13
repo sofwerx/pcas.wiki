@@ -2,10 +2,6 @@
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions. 
 
-<p align="center">
-  <img src="https://dbac8a2e962120c65098-4d6abce208e5e17c2085b466b98c2083.ssl.cf1.rackcdn.com/what-cyber-threat-hunting-pdf-7-w-3416.jpg" width=550>
-</p>
-
 ## **When should you hunt?**
 
 Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs), organized crime, and hacktivism.
@@ -40,7 +36,7 @@ Managing a massive network is not easy, but in order to master the hunt, you mus
 The Cyber Threat Hunting Loop simplifies the hunting process employing only necessary resources. This loop eliminates redundancy, consumes only appropriate resources, and improves network defense by implementing machine learning from prior attacks. This type of learning is critical and creates a security environment with continuous improvement.
 
 <p align="center">
-  <img src="https://26qghe4b17vee13fi2ppyish-wpengine.netdna-ssl.com/media/HuntingLoopBlack-898x1024.png" width=300>
+  <img src="https://26qghe4b17vee13fi2ppyish-wpengine.netdna-ssl.com/media/HuntingLoopBlack-898x1024.png" width=250>
 </p>
 
 * **HYPOTHESIZE** -
@@ -52,11 +48,19 @@ Once a hypothesis is formed, they need to be investigated using various tools an
 * **DISCOVER** -
 Activities that remain unexplained are investigated further in order to discover the APTs origin and used techniques. Consultation with experts on the various systems involved may be needed.
 
+* **IMPROVE** -
+Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. Some examples may include new or updated firewall rules, IPS rules and alerts in your SIEM system, improved incident response procedures, updates to infrastructure, application, or security architecture, etc.
+
 * **RESPOND** -
 After total extent of an attack is known, in order to remediate the attack a response is necessary. General principles to follow are: Remove the malware and restore all altered/removed files to original state, update configurations, permissions, and software versions for prevention, and apply security patches to prevent similar attacks.
 
-* **IMPROVE** -
-Once the attack has been remediated, it is imperative that network defenses are improved. Updates are vital so that similar, future attacks require greater effort on the part of the attackers. Revising your defenses include automating systems to look for what was discovered. Some examples may include new or updated firewall rules, IPS rules and alerts in your SIEM system, improved incident response procedures, updates to infrastructure, application, or security architecture, etc.
+## What is the Cyber Threat Kill Chain?
+
+The Cyber Threat Kill Chain framework is for identification and prevention of cyber intrusions activity. The model identifies what the adversaries must complete in order to achieve their objective. The seven steps of the kill chain enhance visibility into an attack and enrich an analyst’s understanding of an adversary’s tactics, techniques and procedures.
+
+<p align="center">
+  <img src="https://sqrrl.com/media/Sqrrl-Kill-Chain-Stylized.png" width=650>
+</p>
 
 ## **Ten effective tips for Threat Hunting**
 
