@@ -4,7 +4,7 @@ Cyber Threat Hunting is the process of actively and iteratively searching throug
 
 ## **When should you hunt?**
 
-Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. Hunting should be specifically used for the following: Advanced Persistent Threats (APTs), organized crime, and hacktivism.
+Hunting is a manual network defense technique that should only be used when current network security tools fail to stop a threat. A few examples include Advanced Persistent Threats (APTs), organized crime, and hacktivism.
 
 ## **Determine the good and the bad in your network**
 
