@@ -14,7 +14,7 @@
 
 [Moloch Installation: Video Tutorial](https://www.youtube.com/watch?v=3tngQttG_mw)
 
-## Docker Moloch Installation:
+## Moloch Docker Installation:
 Please visit [General Docker Install and Syntax](https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax)
 
 ## Standard Moloch Installation Guide for Ubuntu 16.04:
