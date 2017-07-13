@@ -14,6 +14,31 @@
 
 [Moloch Installation: Video Tutorial](https://www.youtube.com/watch?v=3tngQttG_mw)
 
+## Using Moloch
+
+**Elasticsearch**
+
+Moloch uses Elasticsearch (a distributed, RESTful (Representational State Transfer) search and analytics engine) as a data store, which allows you to quickly search over data. This is useful for analyzing PCAP files related to botnet traffic or to search for specific DNS traffic.
+
+![Moloch ElasticSearch](https://i0.wp.com/hackforlab.com/wp-content/uploads/2015/10/Moloch-Usage-Main-View.png)
+**Map**
+
+Moloch allows PCAP files to be viewed and analyzed with different interfaces. For example, Moloch can link IP addresses to physical locations and display these locations on a map. The darker regions indicate a higher concentration of IP addresses.
+
+![Moloch map](https://hydrasky.com/wp-content/uploads/2017/01/2017-01-09.png)
+
+**Connections**
+
+Moloch also offers a connections view, which shows the relationship between each IP address, down to an internal network level. With this feature, hosts which are making the same type of connection to a known malicious host can be easily identified.
+
+![Moloch connections](https://hydrasky.com/wp-content/uploads/2017/01/1-9.png)
+
+**SPI (Serial Peripheral Interface) View**
+
+Moloch allows you to filter by type of network traffic and by specific properties, such as “http” and “URL”, respectively.  In the example below, the filter is set to http traffic by the user agent.
+
+![Moloch SPI View](https://qbox.io/img/blog/SPI_VIEW_User_Agent.png)
+
 ## Moloch Docker Installation:
 Please visit [General Docker Install and Syntax](https://github.com/sofwerx/pcas/wiki/General-Docker-Install-and-Syntax)
 
@@ -91,28 +116,3 @@ Set ring buf size, see max with `ethool -g eth0`
 Turn off feature, see available features with `ethtool -k eth0`
 
 `ethtool -K eth0 rx off tx off gs off tso off gso off`
-
-## Using Moloch
-
-**Elasticsearch**
-
-Moloch uses Elasticsearch (a distributed, RESTful (Representational State Transfer) search and analytics engine) as a data store, which allows you to quickly search over data. This is useful for analyzing PCAP files related to botnet traffic or to search for specific DNS traffic.
-
-![Moloch ElasticSearch](https://i0.wp.com/hackforlab.com/wp-content/uploads/2015/10/Moloch-Usage-Main-View.png)
-**Map**
-
-Moloch allows PCAP files to be viewed and analyzed with different interfaces. For example, Moloch can link IP addresses to physical locations and display these locations on a map. The darker regions indicate a higher concentration of IP addresses.
-
-![Moloch map](https://hydrasky.com/wp-content/uploads/2017/01/2017-01-09.png)
-
-**Connections**
-
-Moloch also offers a connections view, which shows the relationship between each IP address, down to an internal network level. With this feature, hosts which are making the same type of connection to a known malicious host can be easily identified.
-
-![Moloch connections](https://hydrasky.com/wp-content/uploads/2017/01/1-9.png)
-
-**SPI (Serial Peripheral Interface) View**
-
-Moloch allows you to filter by type of network traffic and by specific properties, such as “http” and “URL”, respectively.  In the example below, the filter is set to http traffic by the user agent.
-
-![Moloch SPI View](https://qbox.io/img/blog/SPI_VIEW_User_Agent.png)
