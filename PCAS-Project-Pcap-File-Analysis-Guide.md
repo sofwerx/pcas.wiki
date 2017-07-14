@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.webpagefx.com/">
+<a href="https://www.webpagefx.com/data/how-is-the-internet-connected/img/how-data-moves-section.png">
  <img src="https://www.webpagefx.com/data/how-is-the-internet-connected/img/how-data-moves-section.png" width=500 />
 </a>
 </p>
