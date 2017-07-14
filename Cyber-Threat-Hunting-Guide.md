@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://sqrrl.com/media/Target-Hunt-Disrupt-e1442253722176.png" width=600>
+   <a href="https://www.webpagefx.com/data/how-is-the-internet-connected/img/how-data-moves-section.png">
+     <img src="https://sqrrl.com/media/Target-Hunt-Disrupt-e1442253722176.png" width=500 />
+   </a>
+</p>
 
 ## **What is Cyber Threat Hunting?**
 
