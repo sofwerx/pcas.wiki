@@ -1,3 +1,5 @@
+# Server Maintenance and Networking
+
 ## What is a Docker Cluster?
 
 A Docker cluster will be used to contain Moloch and its partner programs in a portable container environment. This allows users to quickly install and remove the program as well as neatly use the same hardware for other implementations besides the Moloch service.
@@ -20,6 +22,18 @@ All docker containers will be managed through either Puppet or Openshift.
 The diagram below shows the three primary networks in the area as well as a computer with a static IP on the WAN (Wide Area Network). For testing purposes, we have infected a computer located on the virus network. To demonstrate Moloch's ability to pick up malicious traffic across networks, we have made server6.com the control center for this virus.
 
 ![NetworkDiagram](http://i.imgur.com/IDcotny.png)
+
+## Two-Factor Authentication
+
+Two-factor authentication is a method better securing a login to a website or computer through a one-time password (OTP) that can be randomly generated based on an encryption algorithm and a computer's current system time (TOTP). Many websites have this feature offered to users to help better protect them from account hacks. Traditionally two-factor authentication works by sending a code to the user upon login through either email or SMS so that the user can check the code on a different device. 
+
+### Two-Factor with Google Authenticator
+
+Google Authenticator works a bit differently. The user will install the Google Authenticator app off of the App Store (iOS) or the Google Play Store (Android) and then connect the app to their Google account or whatever site has the same type of encryption enabled. For the first time the user may enter a code off the website they want to place the two-factor on or take a picture of the QR-code with the app. After that Google Authenticator will randomly generate new TOTP keys every 30 seconds.
+
+### Server-End Authentication
+
+Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case nginx. In order to do this another webpage must be made to display the and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matched the website's secret key encryption and then will allow the user to pass to the Moloch webviewer. 
 
 ## NGINX Docker Container
 
