@@ -25,19 +25,19 @@ The diagram below shows the three primary networks in the area as well as a comp
 
 ## Two-Factor Authentication
 
-Two-factor authentication is a method better securing a login to a website or computer through a one-time password (OTP) that can be randomly generated based on an encryption algorithm and a computer's current system time (TOTP). Many websites have this feature offered to users to help better protect them from account hacks. Traditionally two-factor authentication works by sending a code to the user upon login through either email or SMS so that the user can check the code on a different device. 
+Two-factor authentication allows for secure login to a website or computer through a one-time password (OTP) that can be randomly generated, based on an encryption algorithm and a computer's current system time (TOTP). Many websites have this feature offered to users to help better protect them from account hacks. Traditionally two-factor authentication works by sending a code to the user upon login, through either email or SMS, so that the user can check the code on a different device. 
 
-### Two-Factor with Google Authenticator
+## Two-Factor with Google Authenticator
 
-Google Authenticator works a bit differently. The user will install the Google Authenticator app off of the App Store (iOS) or the Google Play Store (Android) and then connect the app to their Google account or whatever site has the same type of encryption enabled. For the first time the user may enter a code off the website they want to place the two-factor on or take a picture of the QR-code with the app. After that Google Authenticator will randomly generate new TOTP keys every 30 seconds.
+Google Authenticator works a bit differently. The user will install the Google Authenticator app from the App Store (iOS) or the Google Play Store (Android) and then connect the app to their Google account or the website which has the same type of encryption enabled. The first time the user logs in, the user may enter a code from the website they want to place the two-factor on or take a picture of the QR-code with the app. After that, Google Authenticator will randomly generate new TOTP keys every 30 seconds.
 
-### Server-End Authentication
+## Server-End Authentication
 
-Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case nginx. In order to do this another webpage must be made to display the and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matched the website's secret key encryption and then will allow the user to pass to the Moloch webviewer. 
+Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case, nginx. In order to do this, another webpage must be made to display and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matches the website's secret key encryption and then will allow the user to pass to the Moloch web viewer. 
 
-### Configuring NGINX and PHP-fpm Docker Containers
+## Configuring NGINX and PHP-fpm Docker Containers
 
-A docker-compose.yml file was made to create and configure the two containers to communicate through a bridged network together. The file can be edited to suit the user's needs. The file will pull and generate a container based on the official NGINX and PHP-fpm images provided by Docker. It will also set up a bridged network called php for the containers to communicate on. The file will also create some docker volumes under the assumption that you already have some configuration files and website files on hand. This is so that the user can edit the files to change configurations at will without corrupting the container. 
+A docker-compose.yml file was made to create and configure the two containers to communicate through a bridged network together. The file can be edited to suit the user's needs. The file will pull and generate a container based on the official NGINX and PHP-fpm images provided by Docker. It will also set up a bridged network called php for the containers to communicate on. The file will also create some docker volumes under the assumption that you already have some configuration files and website files on hand. This is to allow the user to edit the files and change configurations at will without corrupting the container. 
 
 Once the containers are set up, both NGINX and the PHP container will need to be configured further if not already configured:
 
@@ -47,13 +47,14 @@ Once the containers are set up, both NGINX and the PHP container will need to be
 
 Certain lines will be changed to the following:
 
-     listen = 172.17.0.3:9000    #IP of the NGINX container listening on port 9000
-     listen.owner = nginx        #User must be nginx
-     listen.group = nginx        #Group must be nginx
-     listen.mode = 0750          #Mode to execute
+     `listen = 172.17.0.3:9000`    IP of the NGINX container listening on port 9000
+     `listen.owner = nginx`        User must be nginx
+     `listen.group = nginx`        Group must be nginx
+     `listen.mode = 0750`          Mode to execute
+
 ## NGINX Docker Container
 
-The NGINX docker container will be used as a reverse proxy to allow users with access see the Moloch web UI from anywhere in the world. 
+The NGINX docker container will be used as a reverse proxy to allow users with access to see the Moloch web UI from anywhere in the world. 
 
 Installation: (use sudo if not root)
 
@@ -70,7 +71,7 @@ Installation: (use sudo if not root)
 6. Edit the default file so the block below is present:
 
 
-        server {
+        `server {
             listen 443 ssl default_server;
 
             server_name _cloud.sofwerx.org_;
@@ -89,6 +90,6 @@ Installation: (use sudo if not root)
                   proxy_set_header   X-Real-IP $remote_addr;
                   proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
                   proxy_set_header   X-Forwarded-Host $server_name;
-            }
+            }`
 
 7. `docker start proxy`
