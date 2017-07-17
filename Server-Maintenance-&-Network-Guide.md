@@ -69,7 +69,7 @@ Installation: (use sudo if not root)
 6. Edit the default file so the block below is present:
 
 
-        `server {
+        server {
             listen 443 ssl default_server;
 
             server_name _cloud.sofwerx.org_;
@@ -88,6 +88,6 @@ Installation: (use sudo if not root)
                   proxy_set_header   X-Real-IP $remote_addr;
                   proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
                   proxy_set_header   X-Forwarded-Host $server_name;
-            }`
+            }
 
 7. `docker start proxy`
