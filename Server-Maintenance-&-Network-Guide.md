@@ -35,6 +35,20 @@ Google Authenticator works a bit differently. The user will install the Google A
 
 Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case nginx. In order to do this another webpage must be made to display the and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matched the website's secret key encryption and then will allow the user to pass to the Moloch webviewer. 
 
+### Configuring NGINX and PHP-fpm Docker Containers
+
+A docker-compose.yml file was made to create and configure the two containers to communicate through a bridged network together. The file can be edited to suit the user's needs. The file will pull and generate a container based on the official NGINX and PHP-fpm images provided by Docker. It will also set up a bridged network called php for the containers to communicate on. The file will also create some docker volumes under the assumption that you already have some configuration files and website files on hand. This is so that the user can edit the files to change configurations at will without corrupting the container. 
+
+Once the containers are set up, both NGINX and the PHP container will need to be configured further if not already configured:
+
+**NGINX:**
+
+**PHP-fpm:**
+
+Certain lines will be changed to the following:
+
+     listen = 172.17.0.3:9000 #IP of the NGINX container listening on port 9000
+
 ## NGINX Docker Container
 
 The NGINX docker container will be used as a reverse proxy to allow users with access see the Moloch web UI from anywhere in the world. 
