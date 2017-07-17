@@ -47,8 +47,10 @@ Once the containers are set up, both NGINX and the PHP container will need to be
 
 Certain lines will be changed to the following:
 
-     listen = 172.17.0.3:9000 #IP of the NGINX container listening on port 9000
-
+     listen = 172.17.0.3:9000    #IP of the NGINX container listening on port 9000
+     listen.owner = nginx        #User must be nginx
+     listen.group = nginx        #Group must be nginx
+     listen.mode = 0750          #Mode to execute
 ## NGINX Docker Container
 
 The NGINX docker container will be used as a reverse proxy to allow users with access see the Moloch web UI from anywhere in the world. 
