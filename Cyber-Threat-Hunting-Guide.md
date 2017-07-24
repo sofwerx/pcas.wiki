@@ -104,10 +104,5 @@ Developed by Lockheed Martin, the Cyber Kill Chain framework is used to identify
 
 
 ## References
-www.sqrrl.com 
+www.sqrrl.com \
 www.lockheedmartin.com
-
-## References
-https://devcentral.f5.com/articles/ssl-profiles-part-8-client-authentication 
-https://blog.malwarebytes.com/cybercrime/2017/05/how-did-wannacry-ransomworm-spread/
-https://www.webpagefx.com
