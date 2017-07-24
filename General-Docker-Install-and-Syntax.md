@@ -78,4 +78,3 @@ For Ubuntu:
 sources:
 
 www.docker.com
-www.docker.com
