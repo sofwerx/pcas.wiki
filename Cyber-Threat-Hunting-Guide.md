@@ -103,5 +103,7 @@ Developed by Lockheed Martin, the Cyber Kill Chain framework is used to identify
        * [Automating the Hunt](https://www.sans.org/reading-room/whitepapers/analyst/automating-hunt-hidden-threats-36282)
 
 sources: 
-www.sqrrl.com
+
+www.sqrrl.com 
+
 www.lockheedmartin.com
