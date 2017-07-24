@@ -77,4 +77,4 @@ For Ubuntu:
 
 sources: 
 
-www.docker.com
+https://www.docker.com
