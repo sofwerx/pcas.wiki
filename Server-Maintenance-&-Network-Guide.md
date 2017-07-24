@@ -31,63 +31,21 @@ Google Authenticator works a bit differently. The user will install the Google A
 
 ## Server-End Authentication
 
-Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case, nginx. In order to do this, another webpage must be made to display and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matches the website's secret key encryption and then will allow the user to pass to the Moloch web viewer. 
+Moloch does not come with a built in method for two-factor authentication. It is recommended to place the two-factor on the reverse proxy being used to get to the Moloch web viewer, in this case, Apache. In order to do this, another webpage must be made to display and intake the credentials for the authentication process. This includes an image of the QR-Code, a text box to take in a randomly generated key from the user, and a submit button to begin processing information. The process will verify that the key entered matches the website's secret key encryption and then will allow the user to pass to the Moloch web viewer. 
 
-## Configuring NGINX and PHP-fpm Docker Containers
+## Setting up Apache, PHP, and Letsencrypt
 
-A docker-compose.yml file was made to create and configure the two containers to communicate through a bridged network together. The file can be edited to suit the user's needs. The file will pull and generate a container based on the official NGINX and PHP-fpm images provided by Docker. It will also set up a bridged network called php for the containers to communicate on. The file will also create some docker volumes under the assumption that you already have some configuration files and website files on hand. This is to allow the user to edit the files and change configurations at will without corrupting the container. 
+The three programs Apache, PHP, and Letsencrypt will live in a single Docker container. A custom Dockerfile was created to build this image based on existing images of Apache coupled with Letsencyrpt or PHP. Apache is the webserver/proxy that will be used to access Moloch from a different server. Letsencrypt allows us to have free ssl certificates. PHP server will be used to interpret PHP code from the two-factor authentication.
 
-Once the containers are set up, both NGINX and the PHP container will need to be configured further if not already configured:
+This image can also be pulled by using command: docker pull mhochmuth/apache-php-letsencrypt
 
-**NGINX:**
+## Installation
 
-**PHP-fpm:**
+A folder with the Dockerfile and all necessary config files will be provided to build the Dockerfile. It is recommended to create one directory somewhere that will house all things related to the Apache server to keep things organized.
 
-Certain lines will be changed to the following:
-
-     listen = 172.17.0.3:9000    IP of the NGINX container listening on port 9000
-     listen.owner = nginx        User must be nginx
-     listen.group = nginx        Group must be nginx
-     listen.mode = 0750          Mode to execute
-
-## NGINX Docker Container
-
-The NGINX docker container will be used as a reverse proxy to allow users with access to see the Moloch web UI from anywhere in the world. 
-
-Installation: (use sudo if not root)
-
-1. `docker pull linuxserver/letsencrypt`
-
-2. `docker run -d --privileged --name=proxy -v /var/lib/proxy:/config -e PGID=1000 -e PUID=1000 -e EMAIL=\<your email here\> -e URL=\<domain name here\> -p 443:443 -e TZ=America/New_York linuxserver/letsencrypt`
-
-3. `docker stop proxy`
-
-4. `cd /var/lib/proxy`
-
-5. `cd site-confs`
-
-6. Edit the default file so the block below is present:
-
-
-        server {
-            listen 443 ssl default_server;
-
-            server_name _cloud.sofwerx.org_;
-
-            ssl_certificate /config/keys/letsencrypt/fullchain.pem;
-            ssl_certificate_key /config/keys/letsencrypt/privkey.pem;
-            ssl_dhparam /config/nginx/dhparams.pem;
-            ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:kEDH+AESGCM:ECDHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-ECDSA-AES256-SHA:DHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA256:DHE-RSA-AES256-SHA256:DHE-DSS-AES256-SHA:DHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
-            ssl_prefer_server_ciphers on;
-
-            client_max_body_size 0;
-
-            location / {
-                  proxy_pass         http://192.168.100.77:8005;
-                  proxy_set_header   Host $host;
-                  proxy_set_header   X-Real-IP $remote_addr;
-                  proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
-                  proxy_set_header   X-Forwarded-Host $server_name;
-            }
-
-7. `docker start proxy`
+1. If pulling image:
+*   docker pull mhochmuth/apache-php-letsencrypt
+If building Dockerfile:
+*   docker build -t mhochmuth/apache-php-letsencrypt /path/to/Dockerfile
+2. 
+3. docker run -d --name <name> -p 443:443 -e DOMAINS=<domain> -e WEBMASTER_MAIL=<email_for_auth> -v /path/to/letsencrypt:/etc/letsencrypt -v /path/to/webfiles:/var/www/html -v /path/to/logs:/var/log/apache2 -v /path/to/site.conf:/etc/apache2/sites-available/default-ssl.conf -it mhochmuth/apache-php-letsencrypt
