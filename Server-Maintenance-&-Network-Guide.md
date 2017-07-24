@@ -53,4 +53,4 @@ If building Dockerfile:
 
 3. Add provided webfiles to a certain directory of your choice under a folder named www.
 
-4. docker run -d --name <name> -p 443:443 -e DOMAINS=<domain> -e WEBMASTER_MAIL=<email_for_auth> -v /path/to/letsencrypt:/etc/letsencrypt -v /path/to/webfiles:/var/www/html -v /path/to/logs:/var/log/apache2 -v /path/to/site.conf:/etc/apache2/sites-available/default-ssl.conf -it mhochmuth/apache-php-letsencrypt
+4. docker run -d --name \<name\> -p 443:443 -e DOMAINS=\<domain\> -e WEBMASTER_MAIL=\<email_for_auth\> -v /path/to/letsencrypt:/etc/letsencrypt -v /path/to/webfiles:/var/www/html -v /path/to/logs:/var/log/apache2 -v /path/to/site.conf:/etc/apache2/sites-available/default-ssl.conf -it mhochmuth/apache-php-letsencrypt
