@@ -41,11 +41,16 @@ This image can also be pulled by using command: docker pull mhochmuth/apache-php
 
 ## Installation
 
-A folder with the Dockerfile and all necessary config files will be provided to build the Dockerfile. It is recommended to create one directory somewhere that will house all things related to the Apache server to keep things organized.
+A folder with the Dockerfile and all necessary config files will be provided to build the Dockerfile. It is recommended to create one directory somewhere that will house all things related to the Dockerized Apache server to keep things organized.
 
 1. If pulling image:
 *   docker pull mhochmuth/apache-php-letsencrypt
+
 If building Dockerfile:
 *   docker build -t mhochmuth/apache-php-letsencrypt /path/to/Dockerfile
-2. 
-3. docker run -d --name <name> -p 443:443 -e DOMAINS=<domain> -e WEBMASTER_MAIL=<email_for_auth> -v /path/to/letsencrypt:/etc/letsencrypt -v /path/to/webfiles:/var/www/html -v /path/to/logs:/var/log/apache2 -v /path/to/site.conf:/etc/apache2/sites-available/default-ssl.conf -it mhochmuth/apache-php-letsencrypt
+
+2. Create site.conf file:
+
+3. Add provided webfiles to a certain directory of your choice under a folder named www.
+
+4. docker run -d --name <name> -p 443:443 -e DOMAINS=<domain> -e WEBMASTER_MAIL=<email_for_auth> -v /path/to/letsencrypt:/etc/letsencrypt -v /path/to/webfiles:/var/www/html -v /path/to/logs:/var/log/apache2 -v /path/to/site.conf:/etc/apache2/sites-available/default-ssl.conf -it mhochmuth/apache-php-letsencrypt
