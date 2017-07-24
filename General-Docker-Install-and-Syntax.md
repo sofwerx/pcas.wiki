@@ -75,6 +75,6 @@ For Ubuntu:
 
 * `docker volume` Creates sharable storage among docker containers
 
-sources:
+sources: 
 
 www.docker.com
