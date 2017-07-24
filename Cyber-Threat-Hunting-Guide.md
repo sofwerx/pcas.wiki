@@ -4,7 +4,6 @@
    </a>
 </p>
 
-
 ## **What is Cyber Threat Hunting?**
 
 Cyber Threat Hunting is the process of actively and iteratively searching through networks to find, isolate, and remediate advanced threats that escape existing security solutions.
@@ -102,3 +101,7 @@ Developed by Lockheed Martin, the Cyber Kill Chain framework is used to identify
        * [Effective Threat Hunting](https://www.sans.org/reading-room/whitepapers/analyst/who-what-where-when-effective-threat-hunting-36785)
        * [Intelligence Driven Threat Detection Response](https://www.rsa.com/content/dam/rsa/PDF/h1304-intelligence-driven-threat-detection-response-wp.pdf)
        * [Automating the Hunt](https://www.sans.org/reading-room/whitepapers/analyst/automating-hunt-hidden-threats-36282)
+
+sources: 
+www.sqrrl.com
+www.lockheedmartin.com
