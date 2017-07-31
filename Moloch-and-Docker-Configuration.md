@@ -18,7 +18,7 @@
 </p>
 4. Next, run ls to verify the files have populated within the container. Then, run the following 	command:
 
-	`# ./moloch-setup.sh	`
+	`# ./moloch-setup.sh`
 <p align="center">
    <a href="http://i.imgur.com/oOg2vSx.png">
      <img src="http://i.imgur.com/oOg2vSx.png" width=500 />
