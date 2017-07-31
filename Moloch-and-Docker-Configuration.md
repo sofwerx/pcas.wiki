@@ -28,8 +28,8 @@
 
 	`wlp3s0`
 <p align="center">
-   <a href="http://i.imgur.com/oOg2vSx.png">
-     <img src="http://i.imgur.com/oOg2vSx.png" width=500 />
+   <a href="http://i.imgur.com/Ba5nhkM.png">
+     <img src="http://i.imgur.com/Ba5nhkM.png" width=500 />
    </a>
 </p>
 6. Next the following series of prompts will require the input below:
@@ -44,16 +44,16 @@ use (yes or no) [no]
 
 Password to encrypt S2S and other things [no-default]			        Enter a password
 <p align="center">
-   <a href="http://i.imgur.com/oOg2vSx.png">
-     <img src="http://i.imgur.com/oOg2vSx.png" width=500 />
+   <a href="http://i.imgur.com/xZKjcRs.png">
+     <img src="http://i.imgur.com/xZKjcRs.png" width=500 />
    </a>
 </p>
 7. Enter the network interface once more:
 
 	`wlp3s0`
 <p align="center">
-   <a href="http://i.imgur.com/oOg2vSx.png">
-     <img src="http://i.imgur.com/oOg2vSx.png" width=500 />
+   <a href="http://i.imgur.com/P3retXy.png">
+     <img src="http://i.imgur.com/P3retXy.png" width=500 />
    </a>
 </p>
 8. To verify that the Moloch Viewer and Capture are running, run the following command:
@@ -62,8 +62,8 @@ Password to encrypt S2S and other things [no-default]			        Enter a password
 
 	`systemctl status molochcapture`
 <p align="center">
-   <a href="http://i.imgur.com/oOg2vSx.png">
-     <img src="http://i.imgur.com/oOg2vSx.png" width=500 />
+   <a href="http://i.imgur.com/dYHvbBW.png">
+     <img src="http://i.imgur.com/dYHvbBW.png" width=500 />
    </a>
 </p>
 9. Lastly, connect to Moloch via a browser:
