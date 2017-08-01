@@ -72,8 +72,15 @@ Password to encrypt S2S and other things [no-default]			        Enter a password
 	http://localhost:5601/
 (Moloch) Enter username and password (admin and admin)
 10. Kibana Configuration
+
 10. Check the box "Index contains time-based events"
+
 10. Check the box "Use event times to create index pairing"
+
 10. In the Index pattern interval section, select "hourly"
-10. In the Index name or pattern section, input "[Sessions-]YYMMDD
-10. In the Time-   
+
+10. In the Index name or pattern section, input " [Sessions-]YYMMDD "
+
+10. In the Time-field name, select " [fpd] "
+
+10. Click on "Create"
