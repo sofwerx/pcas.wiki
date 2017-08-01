@@ -56,7 +56,7 @@ Password to encrypt S2S and other things [no-default]			        Enter a password
      <img src="http://i.imgur.com/P3retXy.png" width=500 />
    </a>
 </p>
-8. To verify that the Moloch Viewer and Capture are running, run the following command:
+8. If you do not think the Moloch Capture or Viewer is not running, Run the following commands:
 
 	`systemctl status molochviewer`
 
