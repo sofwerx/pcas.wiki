@@ -10,7 +10,7 @@
 </p>
 3. Enter the network interface and press enter:
 
-	`wlp3s0`
+	`wlp3s0 or yours`
 <p align="center">
    <a href="http://i.imgur.com/RHHr9pF.png">
      <img src="http://i.imgur.com/RHHr9pF.png" width=500 />
@@ -26,7 +26,7 @@
 </p>
 5. Enter the network interface again:
 
-	`wlp3s0`
+	`wlp3s0 or yours`
 <p align="center">
    <a href="http://i.imgur.com/Ba5nhkM.png">
      <img src="http://i.imgur.com/Ba5nhkM.png" width=500 />
@@ -50,7 +50,7 @@ Password to encrypt S2S and other things [no-default]			        Enter a password
 </p>
 7. Enter the network interface once more:
 
-	`wlp3s0`
+	`wlp3s0 or yours`
 <p align="center">
    <a href="http://i.imgur.com/P3retXy.png">
      <img src="http://i.imgur.com/P3retXy.png" width=500 />
