@@ -85,10 +85,6 @@ Developed by Lockheed Martin, the Cyber Kill Chain framework is used to identify
 
 ## **References**
 
-   * Apache Spot
-       * [Apache Spot Documentation](http://spot.incubator.apache.org/doc/) 
-       * [Apache Spot Demo](https://www.youtube.com/watch?v=8c_Z1G-MyZM)
-       * [Apache Spot Technical Overview](https://github.com/Open-Network-Insight/open-network-insight/wiki/Apache-Spot-Technical-Overview)
    * Hunting Insiders, Hacktivists, APTs, and the undefined 
        * Hacktivists
            * [Profiling the Hacker](https://www.sans.org/reading-room/whitepapers/hackers/profiling-hackers-33864)
