@@ -79,7 +79,7 @@ Password to encrypt S2S and other things [no-default]			        Enter a password
 
 10. In the Index pattern interval section, select "hourly"
 
-10. In the Index name or pattern section, input " [Sessions-]YYMMDD "
+10. In the Index name or pattern section, input " [sessions-]YYMMDD "
 
 10. In the Time-field name, select " [fpd] "
 
